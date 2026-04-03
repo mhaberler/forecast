@@ -1,0 +1,4943 @@
+{
+    "type": "FeatureCollection",
+    "properties": {
+        "station_id": "11240",
+        "station_name": "Graz-Thalerhof-Flughafen",
+        "elevation": 338,
+        "lat": 46.99396,
+        "lon": 15.44706,
+        "processed": 1775185999,
+        "arrived": 1775185968,
+        "firstSeen": 1775182507,
+        "syn_timestamp": 1775181600,
+        "id_type": "wmo",
+        "origin_member": "A_IUKD04LOWM030200_C_RJTD_20260403031248_122.bufr",
+        "origin_archive": null,
+        "repfmt": "fm94",
+        "encoding": "BUFR",
+        "gts_topic": "aut/wien_met_com_centre/data/core/weather/surface-based-observations/upperair/temp",
+        "fmt": 10,
+        "text": "Unknown",
+        "sonde_psensor": 1,
+        "sonde_tsensor": 4,
+        "sonde_hsensor": 8,
+        "sonde_gepot": 1,
+        "sonde_track": 8,
+        "sonde_measure": 7,
+        "sonde_swversion": "MW41 2.15.0",
+        "sonde_term": null,
+        "sonde_type": 142,
+        "sonde_serial": "V5124676",
+        "sonde_frequency": 404700000,
+        "sonde_humcorr": 3,
+        "balloon_manufacturer": 1,
+        "balloon_type": null,
+        "gas_type": null,
+        "balloon_weight": 0.2,
+        "sequence": 0,
+        "balloon_shelter": null,
+        "gas_weight": 1.1,
+        "channel": "GISC Tokyo",
+        "lastSeen": 1775185649,
+        "path_source": "origin"
+    },
+    "features": [
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.44706,
+                    46.99396,
+                    338
+                ]
+            },
+            "properties": {
+                "time": 1775182507,
+                "gpheight": 338,
+                "temp": 281.95,
+                "dewpoint": 272.39,
+                "pressure": 972,
+                "wind_u": 1.57,
+                "wind_v": -4.32,
+                "flag": 145408
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.44776,
+                    46.99294,
+                    439
+                ]
+            },
+            "properties": {
+                "time": 1775182524,
+                "gpheight": 439,
+                "temp": 282.02,
+                "dewpoint": 271.49,
+                "pressure": 960.3,
+                "wind_u": 2.85,
+                "wind_v": -6.72,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.44824,
+                    46.9919,
+                    552
+                ]
+            },
+            "properties": {
+                "time": 1775182540,
+                "gpheight": 552,
+                "temp": 281.03,
+                "dewpoint": 271.3,
+                "pressure": 947.1,
+                "wind_u": 3.52,
+                "wind_v": -8.28,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.44983,
+                    46.98974,
+                    653
+                ]
+            },
+            "properties": {
+                "time": 1775182563,
+                "gpheight": 653,
+                "temp": 280.22,
+                "dewpoint": 270.82,
+                "pressure": 935.6,
+                "wind_u": 5.29,
+                "wind_v": -11.88,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.45102,
+                    46.98783,
+                    747
+                ]
+            },
+            "properties": {
+                "time": 1775182580,
+                "gpheight": 747,
+                "temp": 279.37,
+                "dewpoint": 270.6,
+                "pressure": 925,
+                "wind_u": 5.02,
+                "wind_v": -12.42,
+                "flag": 65536
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.45216,
+                    46.98583,
+                    852
+                ]
+            },
+            "properties": {
+                "time": 1775182598,
+                "gpheight": 852,
+                "temp": 278.38,
+                "dewpoint": 270.4,
+                "pressure": 913.2,
+                "wind_u": 5.12,
+                "wind_v": -13.35,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.45338,
+                    46.9836,
+                    952
+                ]
+            },
+            "properties": {
+                "time": 1775182616,
+                "gpheight": 952,
+                "temp": 277.61,
+                "dewpoint": 269.85,
+                "pressure": 902.1,
+                "wind_u": 5.2,
+                "wind_v": -14.28,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.45461,
+                    46.98111,
+                    1052
+                ]
+            },
+            "properties": {
+                "time": 1775182634,
+                "gpheight": 1052,
+                "temp": 276.77,
+                "dewpoint": 269.36,
+                "pressure": 891,
+                "wind_u": 4.49,
+                "wind_v": -15.67,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.45472,
+                    46.98081,
+                    1064
+                ]
+            },
+            "properties": {
+                "time": 1775182636,
+                "gpheight": 1064,
+                "temp": 276.71,
+                "dewpoint": 269.31,
+                "pressure": 889.7,
+                "wind_u": 4.22,
+                "wind_v": -15.74,
+                "flag": 2048
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.45516,
+                    46.97956,
+                    1116
+                ]
+            },
+            "properties": {
+                "time": 1775182645,
+                "gpheight": 1116,
+                "temp": 276.22,
+                "dewpoint": 269.17,
+                "pressure": 884,
+                "wind_u": 3.26,
+                "wind_v": -15.36,
+                "flag": 8192
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.45558,
+                    46.97751,
+                    1218
+                ]
+            },
+            "properties": {
+                "time": 1775182660,
+                "gpheight": 1218,
+                "temp": 276.03,
+                "dewpoint": 268.18,
+                "pressure": 873,
+                "wind_u": 1.57,
+                "wind_v": -12.8,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.45576,
+                    46.9756,
+                    1321
+                ]
+            },
+            "properties": {
+                "time": 1775182680,
+                "gpheight": 1321,
+                "temp": 276,
+                "dewpoint": 267.63,
+                "pressure": 861.9,
+                "wind_u": 0.38,
+                "wind_v": -10.99,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.45577,
+                    46.9752,
+                    1338
+                ]
+            },
+            "properties": {
+                "time": 1775182684,
+                "gpheight": 1338,
+                "temp": 275.64,
+                "dewpoint": 267.85,
+                "pressure": 860.1,
+                "wind_u": 0.19,
+                "wind_v": -11,
+                "flag": 8
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.45563,
+                    46.9735,
+                    1433
+                ]
+            },
+            "properties": {
+                "time": 1775182700,
+                "gpheight": 1433,
+                "temp": 274.94,
+                "dewpoint": 267.46,
+                "pressure": 850,
+                "wind_u": -1.17,
+                "wind_v": -11.14,
+                "flag": 65536
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.45522,
+                    46.97142,
+                    1535
+                ]
+            },
+            "properties": {
+                "time": 1775182722,
+                "gpheight": 1535,
+                "temp": 274.2,
+                "dewpoint": 267.16,
+                "pressure": 839.3,
+                "wind_u": -2.59,
+                "wind_v": -10.38,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.45408,
+                    46.96955,
+                    1638
+                ]
+            },
+            "properties": {
+                "time": 1775182742,
+                "gpheight": 1638,
+                "temp": 273.49,
+                "dewpoint": 266.76,
+                "pressure": 828.6,
+                "wind_u": -5.24,
+                "wind_v": -12.33,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.45254,
+                    46.96704,
+                    1742
+                ]
+            },
+            "properties": {
+                "time": 1775182762,
+                "gpheight": 1742,
+                "temp": 273.4,
+                "dewpoint": 266.08,
+                "pressure": 818,
+                "wind_u": -6.42,
+                "wind_v": -13.78,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.45094,
+                    46.96487,
+                    1844.1
+                ]
+            },
+            "properties": {
+                "time": 1775182780,
+                "gpheight": 1844,
+                "temp": 273.09,
+                "dewpoint": 266.05,
+                "pressure": 807.6,
+                "wind_u": -6.98,
+                "wind_v": -12.59,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.4502,
+                    46.96403,
+                    1893.1
+                ]
+            },
+            "properties": {
+                "time": 1775182788,
+                "gpheight": 1893,
+                "temp": 272.96,
+                "dewpoint": 266.24,
+                "pressure": 802.7,
+                "wind_u": -7.1,
+                "wind_v": -12.3,
+                "flag": 12288
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.44984,
+                    46.96356,
+                    1920.1
+                ]
+            },
+            "properties": {
+                "time": 1775182792,
+                "gpheight": 1920,
+                "temp": 272.78,
+                "dewpoint": 266.27,
+                "pressure": 800,
+                "wind_u": -7.31,
+                "wind_v": -12.17,
+                "flag": 8
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.44797,
+                    46.96153,
+                    2022.1
+                ]
+            },
+            "properties": {
+                "time": 1775182811,
+                "gpheight": 2022,
+                "temp": 271.94,
+                "dewpoint": 266.12,
+                "pressure": 789.8,
+                "wind_u": -7.74,
+                "wind_v": -11.06,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.44653,
+                    46.96024,
+                    2100.1
+                ]
+            },
+            "properties": {
+                "time": 1775182825,
+                "gpheight": 2100,
+                "temp": 271.34,
+                "dewpoint": 266.46,
+                "pressure": 782.1,
+                "wind_u": -7.7,
+                "wind_v": -9.85,
+                "flag": 2048
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.44473,
+                    46.95875,
+                    2202.1
+                ]
+            },
+            "properties": {
+                "time": 1775182843,
+                "gpheight": 2202,
+                "temp": 270.39,
+                "dewpoint": 266.4,
+                "pressure": 772.1,
+                "wind_u": -7.55,
+                "wind_v": -9.33,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.44295,
+                    46.95725,
+                    2305.1
+                ]
+            },
+            "properties": {
+                "time": 1775182861,
+                "gpheight": 2305,
+                "temp": 269.57,
+                "dewpoint": 266.68,
+                "pressure": 762.2,
+                "wind_u": -7.2,
+                "wind_v": -8.58,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.44132,
+                    46.9559,
+                    2405.1
+                ]
+            },
+            "properties": {
+                "time": 1775182878,
+                "gpheight": 2405,
+                "temp": 268.81,
+                "dewpoint": 267.35,
+                "pressure": 752.5,
+                "wind_u": -7.37,
+                "wind_v": -7.9,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.44001,
+                    46.9551,
+                    2478.1
+                ]
+            },
+            "properties": {
+                "time": 1775182892,
+                "gpheight": 2478,
+                "temp": 268.17,
+                "dewpoint": 267.21,
+                "pressure": 745.6,
+                "wind_u": -7.63,
+                "wind_v": -7.36,
+                "flag": 2048
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.43812,
+                    46.95372,
+                    2582.1
+                ]
+            },
+            "properties": {
+                "time": 1775182911,
+                "gpheight": 2582,
+                "temp": 267.26,
+                "dewpoint": 267.23,
+                "pressure": 735.8,
+                "wind_u": -6.23,
+                "wind_v": -8.58,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.43797,
+                    46.95357,
+                    2593.1
+                ]
+            },
+            "properties": {
+                "time": 1775182913,
+                "gpheight": 2593,
+                "temp": 267.15,
+                "dewpoint": 267.13,
+                "pressure": 734.8,
+                "wind_u": -6.08,
+                "wind_v": -8.68,
+                "flag": 12288
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.43655,
+                    46.95183,
+                    2694.1
+                ]
+            },
+            "properties": {
+                "time": 1775182934,
+                "gpheight": 2694,
+                "temp": 267.51,
+                "dewpoint": 265.21,
+                "pressure": 725.4,
+                "wind_u": -4.77,
+                "wind_v": -9.36,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.43636,
+                    46.95158,
+                    2708.1
+                ]
+            },
+            "properties": {
+                "time": 1775182937,
+                "gpheight": 2708,
+                "temp": 267.42,
+                "dewpoint": 265.03,
+                "pressure": 724.1,
+                "wind_u": -4.77,
+                "wind_v": -9.36,
+                "flag": 2048
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.43506,
+                    46.94973,
+                    2812.1
+                ]
+            },
+            "properties": {
+                "time": 1775182958,
+                "gpheight": 2812,
+                "temp": 266.73,
+                "dewpoint": 263.66,
+                "pressure": 714.5,
+                "wind_u": -5.75,
+                "wind_v": -9.96,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.4336,
+                    46.94818,
+                    2889.1
+                ]
+            },
+            "properties": {
+                "time": 1775182975,
+                "gpheight": 2889,
+                "temp": 266.29,
+                "dewpoint": 261.78,
+                "pressure": 707.5,
+                "wind_u": -5.33,
+                "wind_v": -9.62,
+                "flag": 12288
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.43263,
+                    46.9468,
+                    2972.1
+                ]
+            },
+            "properties": {
+                "time": 1775182992,
+                "gpheight": 2972,
+                "temp": 265.6,
+                "dewpoint": 261.35,
+                "pressure": 700,
+                "wind_u": -4.47,
+                "wind_v": -9.17,
+                "flag": 65536
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.43132,
+                    46.94495,
+                    3074.2
+                ]
+            },
+            "properties": {
+                "time": 1775183016,
+                "gpheight": 3074,
+                "temp": 264.73,
+                "dewpoint": 260.93,
+                "pressure": 691,
+                "wind_u": -4,
+                "wind_v": -7.84,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.43027,
+                    46.94325,
+                    3177.2
+                ]
+            },
+            "properties": {
+                "time": 1775183040,
+                "gpheight": 3177,
+                "temp": 263.96,
+                "dewpoint": 259.9,
+                "pressure": 681.8,
+                "wind_u": -2.64,
+                "wind_v": -7.66,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.42994,
+                    46.94265,
+                    3217.2
+                ]
+            },
+            "properties": {
+                "time": 1775183049,
+                "gpheight": 3217,
+                "temp": 263.62,
+                "dewpoint": 259.6,
+                "pressure": 678.3,
+                "wind_u": -2.38,
+                "wind_v": -7.32,
+                "flag": 2048
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.42927,
+                    46.94124,
+                    3319.2
+                ]
+            },
+            "properties": {
+                "time": 1775183071,
+                "gpheight": 3319,
+                "temp": 262.83,
+                "dewpoint": 258.92,
+                "pressure": 669.3,
+                "wind_u": -2.51,
+                "wind_v": -6.54,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.42848,
+                    46.9401,
+                    3421.2
+                ]
+            },
+            "properties": {
+                "time": 1775183093,
+                "gpheight": 3421,
+                "temp": 261.92,
+                "dewpoint": 258.63,
+                "pressure": 660.6,
+                "wind_u": -3.1,
+                "wind_v": -5.6,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.42751,
+                    46.93901,
+                    3522.2
+                ]
+            },
+            "properties": {
+                "time": 1775183115,
+                "gpheight": 3522,
+                "temp": 261.18,
+                "dewpoint": 257.75,
+                "pressure": 651.9,
+                "wind_u": -3.7,
+                "wind_v": -5.1,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.42649,
+                    46.93811,
+                    3622.2
+                ]
+            },
+            "properties": {
+                "time": 1775183135,
+                "gpheight": 3622,
+                "temp": 260.21,
+                "dewpoint": 257.59,
+                "pressure": 643.4,
+                "wind_u": -3.19,
+                "wind_v": -5.31,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.42582,
+                    46.93719,
+                    3722.2
+                ]
+            },
+            "properties": {
+                "time": 1775183154,
+                "gpheight": 3722,
+                "temp": 259.25,
+                "dewpoint": 257.41,
+                "pressure": 635,
+                "wind_u": -2.81,
+                "wind_v": -5.52,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.42506,
+                    46.93615,
+                    3827.2
+                ]
+            },
+            "properties": {
+                "time": 1775183174,
+                "gpheight": 3827,
+                "temp": 258.27,
+                "dewpoint": 257.25,
+                "pressure": 626.3,
+                "wind_u": -3.8,
+                "wind_v": -5.64,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.42386,
+                    46.93512,
+                    3929.2
+                ]
+            },
+            "properties": {
+                "time": 1775183195,
+                "gpheight": 3929,
+                "temp": 257.41,
+                "dewpoint": 256.78,
+                "pressure": 617.9,
+                "wind_u": -4.37,
+                "wind_v": -5.59,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.42277,
+                    46.93418,
+                    4031.3
+                ]
+            },
+            "properties": {
+                "time": 1775183213,
+                "gpheight": 4031,
+                "temp": 256.49,
+                "dewpoint": 256.37,
+                "pressure": 609.6,
+                "wind_u": -4.76,
+                "wind_v": -5.67,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.42199,
+                    46.93355,
+                    4102.3
+                ]
+            },
+            "properties": {
+                "time": 1775183226,
+                "gpheight": 4102,
+                "temp": 255.85,
+                "dewpoint": 255.8,
+                "pressure": 603.8,
+                "wind_u": -5.83,
+                "wind_v": -5.63,
+                "flag": 12288
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.42124,
+                    46.93315,
+                    4147.3
+                ]
+            },
+            "properties": {
+                "time": 1775183235,
+                "gpheight": 4147,
+                "temp": 256.09,
+                "dewpoint": 254.84,
+                "pressure": 600.2,
+                "wind_u": -6.76,
+                "wind_v": -6.09,
+                "flag": 2048
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.42124,
+                    46.93315,
+                    4150.3
+                ]
+            },
+            "properties": {
+                "time": 1775183235,
+                "gpheight": 4150,
+                "temp": 256.1,
+                "dewpoint": 254.85,
+                "pressure": 600,
+                "wind_u": -6.76,
+                "wind_v": -6.09,
+                "flag": 8
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.41922,
+                    46.93191,
+                    4254.3
+                ]
+            },
+            "properties": {
+                "time": 1775183255,
+                "gpheight": 4254,
+                "temp": 257.29,
+                "dewpoint": 247.65,
+                "pressure": 591.7,
+                "wind_u": -5.49,
+                "wind_v": -6.09,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.41843,
+                    46.93101,
+                    4356.3
+                ]
+            },
+            "properties": {
+                "time": 1775183273,
+                "gpheight": 4356,
+                "temp": 258.69,
+                "dewpoint": 239.12,
+                "pressure": 583.8,
+                "wind_u": -2.22,
+                "wind_v": -5.79,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.41842,
+                    46.93086,
+                    4370.3
+                ]
+            },
+            "properties": {
+                "time": 1775183276,
+                "gpheight": 4370,
+                "temp": 258.77,
+                "dewpoint": 238.34,
+                "pressure": 582.7,
+                "wind_u": -2.02,
+                "wind_v": -5.86,
+                "flag": 12288
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.41804,
+                    46.92982,
+                    4472.3
+                ]
+            },
+            "properties": {
+                "time": 1775183295,
+                "gpheight": 4472,
+                "temp": 258.2,
+                "dewpoint": 236.63,
+                "pressure": 574.9,
+                "wind_u": -1.46,
+                "wind_v": -6.85,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.4178,
+                    46.92885,
+                    4544.3
+                ]
+            },
+            "properties": {
+                "time": 1775183309,
+                "gpheight": 4544,
+                "temp": 258.34,
+                "dewpoint": 234.65,
+                "pressure": 569.5,
+                "wind_u": -0.12,
+                "wind_v": -7.1,
+                "flag": 4096
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.41809,
+                    46.92803,
+                    4612.3
+                ]
+            },
+            "properties": {
+                "time": 1775183323,
+                "gpheight": 4612,
+                "temp": 257.83,
+                "dewpoint": 234.77,
+                "pressure": 564.3,
+                "wind_u": 1.54,
+                "wind_v": -7.24,
+                "flag": 2048
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.41853,
+                    46.92669,
+                    4716.4
+                ]
+            },
+            "properties": {
+                "time": 1775183342,
+                "gpheight": 4716,
+                "temp": 257.35,
+                "dewpoint": 235.51,
+                "pressure": 556.7,
+                "wind_u": 1.97,
+                "wind_v": -7.34,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.41901,
+                    46.92552,
+                    4820.4
+                ]
+            },
+            "properties": {
+                "time": 1775183361,
+                "gpheight": 4820,
+                "temp": 256.48,
+                "dewpoint": 235.98,
+                "pressure": 549,
+                "wind_u": 2.33,
+                "wind_v": -6.39,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.41971,
+                    46.92449,
+                    4923.4
+                ]
+            },
+            "properties": {
+                "time": 1775183380,
+                "gpheight": 4923,
+                "temp": 255.51,
+                "dewpoint": 234.6,
+                "pressure": 541.5,
+                "wind_u": 3.01,
+                "wind_v": -5.42,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.42045,
+                    46.92369,
+                    5027.4
+                ]
+            },
+            "properties": {
+                "time": 1775183398,
+                "gpheight": 5027,
+                "temp": 254.6,
+                "dewpoint": 235.23,
+                "pressure": 534,
+                "wind_u": 3.66,
+                "wind_v": -4.37,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.42118,
+                    46.92327,
+                    5090.4
+                ]
+            },
+            "properties": {
+                "time": 1775183410,
+                "gpheight": 5090,
+                "temp": 254.08,
+                "dewpoint": 235.5,
+                "pressure": 529.5,
+                "wind_u": 3.91,
+                "wind_v": -3.28,
+                "flag": 2048
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.42202,
+                    46.92299,
+                    5192.4
+                ]
+            },
+            "properties": {
+                "time": 1775183428,
+                "gpheight": 5192,
+                "temp": 253.55,
+                "dewpoint": 234.23,
+                "pressure": 522.3,
+                "wind_u": 2.47,
+                "wind_v": -0.8,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.4224,
+                    46.92305,
+                    5294.4
+                ]
+            },
+            "properties": {
+                "time": 1775183449,
+                "gpheight": 5294,
+                "temp": 253.1,
+                "dewpoint": 234.53,
+                "pressure": 515.1,
+                "wind_u": 1.41,
+                "wind_v": 0.75,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.42286,
+                    46.92329,
+                    5394.5
+                ]
+            },
+            "properties": {
+                "time": 1775183472,
+                "gpheight": 5394,
+                "temp": 252.37,
+                "dewpoint": 233.54,
+                "pressure": 508.2,
+                "wind_u": 1.74,
+                "wind_v": 1.51,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.42313,
+                    46.92348,
+                    5443.5
+                ]
+            },
+            "properties": {
+                "time": 1775183483,
+                "gpheight": 5443,
+                "temp": 251.94,
+                "dewpoint": 233.57,
+                "pressure": 504.8,
+                "wind_u": 1.77,
+                "wind_v": 1.77,
+                "flag": 4096
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.42349,
+                    46.92372,
+                    5515.5
+                ]
+            },
+            "properties": {
+                "time": 1775183499,
+                "gpheight": 5515,
+                "temp": 251.32,
+                "dewpoint": 236.61,
+                "pressure": 500,
+                "wind_u": 1.13,
+                "wind_v": 2.23,
+                "flag": 65536
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.42362,
+                    46.92423,
+                    5618.5
+                ]
+            },
+            "properties": {
+                "time": 1775183520,
+                "gpheight": 5618,
+                "temp": 250.45,
+                "dewpoint": 236.41,
+                "pressure": 493,
+                "wind_u": 0.63,
+                "wind_v": 2.73,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.42383,
+                    46.92462,
+                    5689.5
+                ]
+            },
+            "properties": {
+                "time": 1775183536,
+                "gpheight": 5689,
+                "temp": 249.82,
+                "dewpoint": 237.07,
+                "pressure": 488.2,
+                "wind_u": 1.11,
+                "wind_v": 2.89,
+                "flag": 4096
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.42417,
+                    46.92518,
+                    5792.5
+                ]
+            },
+            "properties": {
+                "time": 1775183558,
+                "gpheight": 5792,
+                "temp": 249.21,
+                "dewpoint": 243.26,
+                "pressure": 481.4,
+                "wind_u": 1.32,
+                "wind_v": 2.58,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.4247,
+                    46.92566,
+                    5895.6
+                ]
+            },
+            "properties": {
+                "time": 1775183581,
+                "gpheight": 5895,
+                "temp": 248.82,
+                "dewpoint": 245.24,
+                "pressure": 474.7,
+                "wind_u": 2.22,
+                "wind_v": 2.3,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.42485,
+                    46.92582,
+                    5923.6
+                ]
+            },
+            "properties": {
+                "time": 1775183587,
+                "gpheight": 5923,
+                "temp": 248.63,
+                "dewpoint": 245.32,
+                "pressure": 472.8,
+                "wind_u": 2.64,
+                "wind_v": 2.3,
+                "flag": 4096
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.42561,
+                    46.92613,
+                    6027.6
+                ]
+            },
+            "properties": {
+                "time": 1775183604,
+                "gpheight": 6027,
+                "temp": 247.98,
+                "dewpoint": 243.95,
+                "pressure": 466.1,
+                "wind_u": 3.65,
+                "wind_v": 1.63,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.42658,
+                    46.92628,
+                    6129.6
+                ]
+            },
+            "properties": {
+                "time": 1775183621,
+                "gpheight": 6129,
+                "temp": 247.09,
+                "dewpoint": 243.21,
+                "pressure": 459.6,
+                "wind_u": 4.09,
+                "wind_v": 0.29,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.42751,
+                    46.92624,
+                    6233.6
+                ]
+            },
+            "properties": {
+                "time": 1775183641,
+                "gpheight": 6233,
+                "temp": 246.21,
+                "dewpoint": 242.27,
+                "pressure": 453.1,
+                "wind_u": 3.3,
+                "wind_v": 0,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.42816,
+                    46.92626,
+                    6318.6
+                ]
+            },
+            "properties": {
+                "time": 1775183659,
+                "gpheight": 6318,
+                "temp": 245.53,
+                "dewpoint": 242.23,
+                "pressure": 447.7,
+                "wind_u": 1.7,
+                "wind_v": -0.03,
+                "flag": 4096
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.42845,
+                    46.92618,
+                    6420.7
+                ]
+            },
+            "properties": {
+                "time": 1775183681,
+                "gpheight": 6420,
+                "temp": 245.17,
+                "dewpoint": 237.51,
+                "pressure": 441.4,
+                "wind_u": 1.56,
+                "wind_v": -1.09,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.42874,
+                    46.92601,
+                    6473.7
+                ]
+            },
+            "properties": {
+                "time": 1775183693,
+                "gpheight": 6473,
+                "temp": 244.85,
+                "dewpoint": 235.97,
+                "pressure": 438.1,
+                "wind_u": 1.93,
+                "wind_v": -1.74,
+                "flag": 12288
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.4294,
+                    46.92561,
+                    6575.7
+                ]
+            },
+            "properties": {
+                "time": 1775183716,
+                "gpheight": 6575,
+                "temp": 243.95,
+                "dewpoint": 235.93,
+                "pressure": 431.9,
+                "wind_u": 2.05,
+                "wind_v": -1.91,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.42992,
+                    46.92527,
+                    6676.7
+                ]
+            },
+            "properties": {
+                "time": 1775183737,
+                "gpheight": 6676,
+                "temp": 242.97,
+                "dewpoint": 235.74,
+                "pressure": 425.9,
+                "wind_u": 1.66,
+                "wind_v": -1.44,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.43028,
+                    46.92505,
+                    6779.7
+                ]
+            },
+            "properties": {
+                "time": 1775183758,
+                "gpheight": 6779,
+                "temp": 241.99,
+                "dewpoint": 235.53,
+                "pressure": 419.8,
+                "wind_u": 1.3,
+                "wind_v": -0.75,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.43065,
+                    46.92501,
+                    6880.8
+                ]
+            },
+            "properties": {
+                "time": 1775183777,
+                "gpheight": 6880,
+                "temp": 241.01,
+                "dewpoint": 235.26,
+                "pressure": 413.8,
+                "wind_u": 1.3,
+                "wind_v": -0.05,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.4307,
+                    46.92501,
+                    6902.8
+                ]
+            },
+            "properties": {
+                "time": 1775183782,
+                "gpheight": 6902,
+                "temp": 240.83,
+                "dewpoint": 235.16,
+                "pressure": 412.5,
+                "wind_u": 1.19,
+                "wind_v": 0.13,
+                "flag": 2048
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.43101,
+                    46.92507,
+                    7004.8
+                ]
+            },
+            "properties": {
+                "time": 1775183801,
+                "gpheight": 7004,
+                "temp": 239.91,
+                "dewpoint": 235.34,
+                "pressure": 406.6,
+                "wind_u": 1.77,
+                "wind_v": 0.94,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.43145,
+                    46.92526,
+                    7105.8
+                ]
+            },
+            "properties": {
+                "time": 1775183817,
+                "gpheight": 7105,
+                "temp": 239.32,
+                "dewpoint": 235.32,
+                "pressure": 400.8,
+                "wind_u": 2.52,
+                "wind_v": 1.63,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.43155,
+                    46.92531,
+                    7118.8
+                ]
+            },
+            "properties": {
+                "time": 1775183819,
+                "gpheight": 7118,
+                "temp": 239.21,
+                "dewpoint": 235.24,
+                "pressure": 400,
+                "wind_u": 2.68,
+                "wind_v": 1.74,
+                "flag": 65536
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.4323,
+                    46.9256,
+                    7218.8
+                ]
+            },
+            "properties": {
+                "time": 1775183837,
+                "gpheight": 7218,
+                "temp": 238.51,
+                "dewpoint": 234.88,
+                "pressure": 394.4,
+                "wind_u": 3.96,
+                "wind_v": 1.68,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.43347,
+                    46.92581,
+                    7311.9
+                ]
+            },
+            "properties": {
+                "time": 1775183856,
+                "gpheight": 7311,
+                "temp": 237.8,
+                "dewpoint": 233.45,
+                "pressure": 389.1,
+                "wind_u": 4.78,
+                "wind_v": 1.46,
+                "flag": 2048
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.43491,
+                    46.92621,
+                    7411.9
+                ]
+            },
+            "properties": {
+                "time": 1775183877,
+                "gpheight": 7411,
+                "temp": 237.18,
+                "dewpoint": 233.44,
+                "pressure": 383.6,
+                "wind_u": 5.51,
+                "wind_v": 3.05,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.43611,
+                    46.92678,
+                    7488.9
+                ]
+            },
+            "properties": {
+                "time": 1775183893,
+                "gpheight": 7488,
+                "temp": 236.7,
+                "dewpoint": 232.96,
+                "pressure": 379.3,
+                "wind_u": 5.8,
+                "wind_v": 3.91,
+                "flag": 2048
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.43783,
+                    46.92756,
+                    7590.9
+                ]
+            },
+            "properties": {
+                "time": 1775183915,
+                "gpheight": 7590,
+                "temp": 235.78,
+                "dewpoint": 232.54,
+                "pressure": 373.8,
+                "wind_u": 6.21,
+                "wind_v": 4.03,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.43876,
+                    46.92796,
+                    7640.9
+                ]
+            },
+            "properties": {
+                "time": 1775183926,
+                "gpheight": 7640,
+                "temp": 235.32,
+                "dewpoint": 232.47,
+                "pressure": 371.1,
+                "wind_u": 6.6,
+                "wind_v": 3.97,
+                "flag": 4096
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.4407,
+                    46.92872,
+                    7742
+                ]
+            },
+            "properties": {
+                "time": 1775183948,
+                "gpheight": 7741,
+                "temp": 234.62,
+                "dewpoint": 230.79,
+                "pressure": 365.7,
+                "wind_u": 6.75,
+                "wind_v": 3.9,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.44288,
+                    46.92955,
+                    7844
+                ]
+            },
+            "properties": {
+                "time": 1775183971,
+                "gpheight": 7843,
+                "temp": 234.25,
+                "dewpoint": 229.26,
+                "pressure": 360.3,
+                "wind_u": 7.52,
+                "wind_v": 3.51,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.44511,
+                    46.9301,
+                    7944
+                ]
+            },
+            "properties": {
+                "time": 1775183993,
+                "gpheight": 7943,
+                "temp": 233.47,
+                "dewpoint": 229.31,
+                "pressure": 355.1,
+                "wind_u": 7.99,
+                "wind_v": 2.6,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.44744,
+                    46.93055,
+                    8045
+                ]
+            },
+            "properties": {
+                "time": 1775184014,
+                "gpheight": 8044,
+                "temp": 232.56,
+                "dewpoint": 228.85,
+                "pressure": 349.8,
+                "wind_u": 8.57,
+                "wind_v": 1.98,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.44929,
+                    46.93073,
+                    8151.1
+                ]
+            },
+            "properties": {
+                "time": 1775184030,
+                "gpheight": 8150,
+                "temp": 231.95,
+                "dewpoint": 225.41,
+                "pressure": 344.4,
+                "wind_u": 8.65,
+                "wind_v": 0.91,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.45082,
+                    46.93088,
+                    8252.1
+                ]
+            },
+            "properties": {
+                "time": 1775184044,
+                "gpheight": 8251,
+                "temp": 231.15,
+                "dewpoint": 225.2,
+                "pressure": 339.3,
+                "wind_u": 9.1,
+                "wind_v": 0,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.45267,
+                    46.93067,
+                    8353.1
+                ]
+            },
+            "properties": {
+                "time": 1775184059,
+                "gpheight": 8352,
+                "temp": 230.3,
+                "dewpoint": 223.75,
+                "pressure": 334.3,
+                "wind_u": 8.99,
+                "wind_v": 0.31,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.4547,
+                    46.93094,
+                    8454.1
+                ]
+            },
+            "properties": {
+                "time": 1775184076,
+                "gpheight": 8453,
+                "temp": 229.37,
+                "dewpoint": 223.06,
+                "pressure": 329.3,
+                "wind_u": 10.34,
+                "wind_v": 1.09,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.45708,
+                    46.93097,
+                    8559.2
+                ]
+            },
+            "properties": {
+                "time": 1775184092,
+                "gpheight": 8558,
+                "temp": 228.4,
+                "dewpoint": 222.81,
+                "pressure": 324.2,
+                "wind_u": 10.9,
+                "wind_v": -0.19,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.45924,
+                    46.93092,
+                    8659.2
+                ]
+            },
+            "properties": {
+                "time": 1775184107,
+                "gpheight": 8658,
+                "temp": 227.47,
+                "dewpoint": 222.25,
+                "pressure": 319.4,
+                "wind_u": 11.26,
+                "wind_v": -1.78,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.4606,
+                    46.93068,
+                    8727.2
+                ]
+            },
+            "properties": {
+                "time": 1775184117,
+                "gpheight": 8726,
+                "temp": 227.01,
+                "dewpoint": 220.09,
+                "pressure": 316.1,
+                "wind_u": 12.72,
+                "wind_v": -2.7,
+                "flag": 4096
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.46078,
+                    46.93066,
+                    8734.2
+                ]
+            },
+            "properties": {
+                "time": 1775184118,
+                "gpheight": 8733,
+                "temp": 226.95,
+                "dewpoint": 220.11,
+                "pressure": 315.8,
+                "wind_u": 12.86,
+                "wind_v": -2.97,
+                "flag": 2048
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.46448,
+                    46.93001,
+                    8836.2
+                ]
+            },
+            "properties": {
+                "time": 1775184137,
+                "gpheight": 8835,
+                "temp": 226.08,
+                "dewpoint": 219.94,
+                "pressure": 311,
+                "wind_u": 15.52,
+                "wind_v": -3.87,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.46893,
+                    46.92928,
+                    8937.3
+                ]
+            },
+            "properties": {
+                "time": 1775184158,
+                "gpheight": 8936,
+                "temp": 225.16,
+                "dewpoint": 219.59,
+                "pressure": 306.2,
+                "wind_u": 15.94,
+                "wind_v": -3.39,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.47318,
+                    46.92876,
+                    9037.3
+                ]
+            },
+            "properties": {
+                "time": 1775184179,
+                "gpheight": 9036,
+                "temp": 224.34,
+                "dewpoint": 218.91,
+                "pressure": 301.6,
+                "wind_u": 15.21,
+                "wind_v": -2.41,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.47472,
+                    46.92859,
+                    9072.3
+                ]
+            },
+            "properties": {
+                "time": 1775184187,
+                "gpheight": 9071,
+                "temp": 223.98,
+                "dewpoint": 219.32,
+                "pressure": 300,
+                "wind_u": 14.95,
+                "wind_v": -2.1,
+                "flag": 65536
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.47894,
+                    46.92827,
+                    9176.3
+                ]
+            },
+            "properties": {
+                "time": 1775184209,
+                "gpheight": 9175,
+                "temp": 223.04,
+                "dewpoint": 218.9,
+                "pressure": 295.3,
+                "wind_u": 14.27,
+                "wind_v": -1,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.47987,
+                    46.92826,
+                    9199.4
+                ]
+            },
+            "properties": {
+                "time": 1775184214,
+                "gpheight": 9198,
+                "temp": 222.86,
+                "dewpoint": 218.86,
+                "pressure": 294.3,
+                "wind_u": 14.38,
+                "wind_v": -0.75,
+                "flag": 4096
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.48273,
+                    46.92817,
+                    9267.4
+                ]
+            },
+            "properties": {
+                "time": 1775184229,
+                "gpheight": 9266,
+                "temp": 222.31,
+                "dewpoint": 217.99,
+                "pressure": 291.2,
+                "wind_u": 14.89,
+                "wind_v": -0.52,
+                "flag": 2048
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.48737,
+                    46.92804,
+                    9368.4
+                ]
+            },
+            "properties": {
+                "time": 1775184252,
+                "gpheight": 9367,
+                "temp": 221.43,
+                "dewpoint": 216.8,
+                "pressure": 286.7,
+                "wind_u": 15.56,
+                "wind_v": -1.09,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.4894,
+                    46.92789,
+                    9412.4
+                ]
+            },
+            "properties": {
+                "time": 1775184262,
+                "gpheight": 9411,
+                "temp": 221.04,
+                "dewpoint": 216.27,
+                "pressure": 284.7,
+                "wind_u": 15.74,
+                "wind_v": -1.38,
+                "flag": 8192
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.4943,
+                    46.9276,
+                    9513.4
+                ]
+            },
+            "properties": {
+                "time": 1775184285,
+                "gpheight": 9512,
+                "temp": 220.33,
+                "dewpoint": 213.62,
+                "pressure": 280.3,
+                "wind_u": 16.61,
+                "wind_v": -1.75,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.49942,
+                    46.9271,
+                    9614.5
+                ]
+            },
+            "properties": {
+                "time": 1775184308,
+                "gpheight": 9613,
+                "temp": 219.57,
+                "dewpoint": 213.17,
+                "pressure": 276,
+                "wind_u": 17.14,
+                "wind_v": -3.02,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.50466,
+                    46.92641,
+                    9717.5
+                ]
+            },
+            "properties": {
+                "time": 1775184331,
+                "gpheight": 9716,
+                "temp": 218.97,
+                "dewpoint": 211.92,
+                "pressure": 271.6,
+                "wind_u": 17.63,
+                "wind_v": -3.11,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.50675,
+                    46.92618,
+                    9755.5
+                ]
+            },
+            "properties": {
+                "time": 1775184340,
+                "gpheight": 9754,
+                "temp": 218.7,
+                "dewpoint": 211.61,
+                "pressure": 270,
+                "wind_u": 17.88,
+                "wind_v": -2.83,
+                "flag": 2048
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.51188,
+                    46.9257,
+                    9857.6
+                ]
+            },
+            "properties": {
+                "time": 1775184362,
+                "gpheight": 9856,
+                "temp": 218.12,
+                "dewpoint": 211.32,
+                "pressure": 265.7,
+                "wind_u": 17.03,
+                "wind_v": -2.39,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.51659,
+                    46.92529,
+                    9959.6
+                ]
+            },
+            "properties": {
+                "time": 1775184384,
+                "gpheight": 9958,
+                "temp": 217.17,
+                "dewpoint": 211.6,
+                "pressure": 261.5,
+                "wind_u": 16.18,
+                "wind_v": -1.99,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.52139,
+                    46.92479,
+                    10060.6
+                ]
+            },
+            "properties": {
+                "time": 1775184407,
+                "gpheight": 10059,
+                "temp": 216.5,
+                "dewpoint": 210.3,
+                "pressure": 257.4,
+                "wind_u": 15.98,
+                "wind_v": -3.69,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.52592,
+                    46.92381,
+                    10163.7
+                ]
+            },
+            "properties": {
+                "time": 1775184429,
+                "gpheight": 10162,
+                "temp": 216.33,
+                "dewpoint": 208.67,
+                "pressure": 253.2,
+                "wind_u": 14.57,
+                "wind_v": -5.3,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.52842,
+                    46.92313,
+                    10232.7
+                ]
+            },
+            "properties": {
+                "time": 1775184443,
+                "gpheight": 10231,
+                "temp": 215.85,
+                "dewpoint": 208.51,
+                "pressure": 250.5,
+                "wind_u": 13.44,
+                "wind_v": -5.16,
+                "flag": 2048
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.52888,
+                    46.923,
+                    10243.7
+                ]
+            },
+            "properties": {
+                "time": 1775184446,
+                "gpheight": 10242,
+                "temp": 215.75,
+                "dewpoint": 208.48,
+                "pressure": 250,
+                "wind_u": 13.35,
+                "wind_v": -5.12,
+                "flag": 65536
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.53247,
+                    46.92209,
+                    10345.7
+                ]
+            },
+            "properties": {
+                "time": 1775184467,
+                "gpheight": 10344,
+                "temp": 215.03,
+                "dewpoint": 208.26,
+                "pressure": 246,
+                "wind_u": 12.91,
+                "wind_v": -3.95,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.53517,
+                    46.92161,
+                    10424.7
+                ]
+            },
+            "properties": {
+                "time": 1775184483,
+                "gpheight": 10423,
+                "temp": 214.64,
+                "dewpoint": 207.88,
+                "pressure": 242.9,
+                "wind_u": 12.36,
+                "wind_v": -3.31,
+                "flag": 40960
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.53793,
+                    46.92113,
+                    10525.8
+                ]
+            },
+            "properties": {
+                "time": 1775184501,
+                "gpheight": 10524,
+                "temp": 214.54,
+                "dewpoint": 205.52,
+                "pressure": 239.1,
+                "wind_u": 10.11,
+                "wind_v": -1.97,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.53819,
+                    46.92111,
+                    10539.8
+                ]
+            },
+            "properties": {
+                "time": 1775184503,
+                "gpheight": 10538,
+                "temp": 214.51,
+                "dewpoint": 205.24,
+                "pressure": 238.5,
+                "wind_u": 9.65,
+                "wind_v": -1.7,
+                "flag": 2048
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.53968,
+                    46.92097,
+                    10619.8
+                ]
+            },
+            "properties": {
+                "time": 1775184517,
+                "gpheight": 10618,
+                "temp": 214.8,
+                "dewpoint": 203.49,
+                "pressure": 235.5,
+                "wind_u": 6.65,
+                "wind_v": 0.82,
+                "flag": 2048
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.54054,
+                    46.92129,
+                    10676.8
+                ]
+            },
+            "properties": {
+                "time": 1775184529,
+                "gpheight": 10675,
+                "temp": 215.19,
+                "dewpoint": 202.55,
+                "pressure": 233.4,
+                "wind_u": 4.21,
+                "wind_v": 3.54,
+                "flag": 2048
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.54097,
+                    46.92181,
+                    10732.8
+                ]
+            },
+            "properties": {
+                "time": 1775184541,
+                "gpheight": 10731,
+                "temp": 215.73,
+                "dewpoint": 201.65,
+                "pressure": 231.3,
+                "wind_u": 2.08,
+                "wind_v": 6.05,
+                "flag": 2048
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.54116,
+                    46.92324,
+                    10823.9
+                ]
+            },
+            "properties": {
+                "time": 1775184561,
+                "gpheight": 10822,
+                "temp": 216.53,
+                "dewpoint": 200.54,
+                "pressure": 228,
+                "wind_u": 0.35,
+                "wind_v": 9.89,
+                "flag": 2048
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.54129,
+                    46.92573,
+                    10926.9
+                ]
+            },
+            "properties": {
+                "time": 1775184584,
+                "gpheight": 10925,
+                "temp": 218.25,
+                "dewpoint": 197.39,
+                "pressure": 224.3,
+                "wind_u": 2.22,
+                "wind_v": 12.61,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.54161,
+                    46.92667,
+                    10963.9
+                ]
+            },
+            "properties": {
+                "time": 1775184592,
+                "gpheight": 10962,
+                "temp": 218.88,
+                "dewpoint": 195.23,
+                "pressure": 223.1,
+                "wind_u": 3.8,
+                "wind_v": 12.43,
+                "flag": 2048
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.54334,
+                    46.92894,
+                    11065
+                ]
+            },
+            "properties": {
+                "time": 1775184614,
+                "gpheight": 11063,
+                "temp": 220.55,
+                "dewpoint": 191.89,
+                "pressure": 219.6,
+                "wind_u": 6.89,
+                "wind_v": 11.02,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.5456,
+                    46.93107,
+                    11165
+                ]
+            },
+            "properties": {
+                "time": 1775184636,
+                "gpheight": 11163,
+                "temp": 221.22,
+                "dewpoint": 193.16,
+                "pressure": 216.2,
+                "wind_u": 8.5,
+                "wind_v": 9.44,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.54824,
+                    46.93258,
+                    11269
+                ]
+            },
+            "properties": {
+                "time": 1775184658,
+                "gpheight": 11267,
+                "temp": 222.22,
+                "dewpoint": 193.04,
+                "pressure": 212.8,
+                "wind_u": 10.15,
+                "wind_v": 5.4,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.54936,
+                    46.93282,
+                    11311
+                ]
+            },
+            "properties": {
+                "time": 1775184666,
+                "gpheight": 11309,
+                "temp": 222.8,
+                "dewpoint": 192.83,
+                "pressure": 211.4,
+                "wind_u": 10.74,
+                "wind_v": 4.12,
+                "flag": 2048
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.55208,
+                    46.93346,
+                    11412.1
+                ]
+            },
+            "properties": {
+                "time": 1775184685,
+                "gpheight": 11410,
+                "temp": 223.04,
+                "dewpoint": 192.65,
+                "pressure": 208.2,
+                "wind_u": 10.88,
+                "wind_v": 5.07,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.55518,
+                    46.93478,
+                    11512.1
+                ]
+            },
+            "properties": {
+                "time": 1775184706,
+                "gpheight": 11510,
+                "temp": 223.32,
+                "dewpoint": 192.39,
+                "pressure": 205,
+                "wind_u": 12.04,
+                "wind_v": 5.87,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.55721,
+                    46.93524,
+                    11577.1
+                ]
+            },
+            "properties": {
+                "time": 1775184718,
+                "gpheight": 11575,
+                "temp": 224.14,
+                "dewpoint": 192.37,
+                "pressure": 203,
+                "wind_u": 12.67,
+                "wind_v": 4.36,
+                "flag": 12288
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.56011,
+                    46.93585,
+                    11674.2
+                ]
+            },
+            "properties": {
+                "time": 1775184736,
+                "gpheight": 11672,
+                "temp": 223.32,
+                "dewpoint": 192.17,
+                "pressure": 200,
+                "wind_u": 12.42,
+                "wind_v": 3.1,
+                "flag": 65536
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.56316,
+                    46.93626,
+                    11775.2
+                ]
+            },
+            "properties": {
+                "time": 1775184755,
+                "gpheight": 11773,
+                "temp": 222.41,
+                "dewpoint": 192.07,
+                "pressure": 196.9,
+                "wind_u": 11.25,
+                "wind_v": 2.39,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.56624,
+                    46.93676,
+                    11877.3
+                ]
+            },
+            "properties": {
+                "time": 1775184777,
+                "gpheight": 11875,
+                "temp": 222.62,
+                "dewpoint": 191.7,
+                "pressure": 193.9,
+                "wind_u": 9.95,
+                "wind_v": 2.67,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.56864,
+                    46.93719,
+                    11978.3
+                ]
+            },
+            "properties": {
+                "time": 1775184797,
+                "gpheight": 11976,
+                "temp": 223.03,
+                "dewpoint": 191.71,
+                "pressure": 190.9,
+                "wind_u": 8.46,
+                "wind_v": 2.43,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.57065,
+                    46.93772,
+                    12080.3
+                ]
+            },
+            "properties": {
+                "time": 1775184817,
+                "gpheight": 12078,
+                "temp": 222.79,
+                "dewpoint": 191.41,
+                "pressure": 187.9,
+                "wind_u": 8.16,
+                "wind_v": 3.3,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.57309,
+                    46.93841,
+                    12185.4
+                ]
+            },
+            "properties": {
+                "time": 1775184838,
+                "gpheight": 12183,
+                "temp": 222.62,
+                "dewpoint": 191.44,
+                "pressure": 184.9,
+                "wind_u": 9.68,
+                "wind_v": 3.52,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.57589,
+                    46.93897,
+                    12285.4
+                ]
+            },
+            "properties": {
+                "time": 1775184858,
+                "gpheight": 12283,
+                "temp": 222.94,
+                "dewpoint": 191.2,
+                "pressure": 182.1,
+                "wind_u": 10.96,
+                "wind_v": 3.14,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.57604,
+                    46.939,
+                    12290.4
+                ]
+            },
+            "properties": {
+                "time": 1775184859,
+                "gpheight": 12288,
+                "temp": 222.93,
+                "dewpoint": 191.18,
+                "pressure": 182,
+                "wind_u": 10.96,
+                "wind_v": 3.14,
+                "flag": 2048
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.57908,
+                    46.93965,
+                    12393.5
+                ]
+            },
+            "properties": {
+                "time": 1775184880,
+                "gpheight": 12391,
+                "temp": 222.74,
+                "dewpoint": 191.06,
+                "pressure": 179.1,
+                "wind_u": 11.13,
+                "wind_v": 4.5,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.58199,
+                    46.94068,
+                    12494.5
+                ]
+            },
+            "properties": {
+                "time": 1775184900,
+                "gpheight": 12492,
+                "temp": 222.83,
+                "dewpoint": 191.16,
+                "pressure": 176.4,
+                "wind_u": 10.48,
+                "wind_v": 6.05,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.5847,
+                    46.94188,
+                    12594.5
+                ]
+            },
+            "properties": {
+                "time": 1775184921,
+                "gpheight": 12592,
+                "temp": 222.45,
+                "dewpoint": 190.98,
+                "pressure": 173.7,
+                "wind_u": 9.92,
+                "wind_v": 6.2,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.58765,
+                    46.94304,
+                    12697.6
+                ]
+            },
+            "properties": {
+                "time": 1775184943,
+                "gpheight": 12695,
+                "temp": 222.24,
+                "dewpoint": 190.74,
+                "pressure": 170.9,
+                "wind_u": 9.34,
+                "wind_v": 5.61,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.59,
+                    46.94412,
+                    12800.6
+                ]
+            },
+            "properties": {
+                "time": 1775184965,
+                "gpheight": 12798,
+                "temp": 222.1,
+                "dewpoint": 190.6,
+                "pressure": 168.3,
+                "wind_u": 7.15,
+                "wind_v": 5.79,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.59096,
+                    46.9447,
+                    12851.6
+                ]
+            },
+            "properties": {
+                "time": 1775184976,
+                "gpheight": 12849,
+                "temp": 222.17,
+                "dewpoint": 190.54,
+                "pressure": 167,
+                "wind_u": 6.44,
+                "wind_v": 6,
+                "flag": 2048
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.59276,
+                    46.94578,
+                    12951.7
+                ]
+            },
+            "properties": {
+                "time": 1775184997,
+                "gpheight": 12949,
+                "temp": 222.61,
+                "dewpoint": 190.47,
+                "pressure": 164.4,
+                "wind_u": 6.96,
+                "wind_v": 4.7,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.59466,
+                    46.9465,
+                    13054.7
+                ]
+            },
+            "properties": {
+                "time": 1775185019,
+                "gpheight": 13052,
+                "temp": 222.74,
+                "dewpoint": 190.57,
+                "pressure": 161.8,
+                "wind_u": 6.73,
+                "wind_v": 3.73,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.59585,
+                    46.94699,
+                    13115.8
+                ]
+            },
+            "properties": {
+                "time": 1775185032,
+                "gpheight": 13113,
+                "temp": 222.51,
+                "dewpoint": 190.58,
+                "pressure": 160.3,
+                "wind_u": 7.52,
+                "wind_v": 4.17,
+                "flag": 2048
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.59802,
+                    46.94781,
+                    13215.8
+                ]
+            },
+            "properties": {
+                "time": 1775185053,
+                "gpheight": 13213,
+                "temp": 222.9,
+                "dewpoint": 190.56,
+                "pressure": 157.9,
+                "wind_u": 6.96,
+                "wind_v": 4.52,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.59983,
+                    46.94878,
+                    13318.8
+                ]
+            },
+            "properties": {
+                "time": 1775185075,
+                "gpheight": 13316,
+                "temp": 222.79,
+                "dewpoint": 190.43,
+                "pressure": 155.4,
+                "wind_u": 6.71,
+                "wind_v": 4.88,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.60214,
+                    46.94976,
+                    13419.9
+                ]
+            },
+            "properties": {
+                "time": 1775185097,
+                "gpheight": 13417,
+                "temp": 222.59,
+                "dewpoint": 190.11,
+                "pressure": 153,
+                "wind_u": 8.64,
+                "wind_v": 5.61,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.60469,
+                    46.95099,
+                    13521.9
+                ]
+            },
+            "properties": {
+                "time": 1775185119,
+                "gpheight": 13519,
+                "temp": 222.68,
+                "dewpoint": 190.17,
+                "pressure": 150.6,
+                "wind_u": 8,
+                "wind_v": 6.48,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.60528,
+                    46.95133,
+                    13549.9
+                ]
+            },
+            "properties": {
+                "time": 1775185125,
+                "gpheight": 13547,
+                "temp": 222.72,
+                "dewpoint": 190.31,
+                "pressure": 150,
+                "wind_u": 7.74,
+                "wind_v": 6.49,
+                "flag": 65536
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.60747,
+                    46.95262,
+                    13654
+                ]
+            },
+            "properties": {
+                "time": 1775185147,
+                "gpheight": 13651,
+                "temp": 222.84,
+                "dewpoint": 190.25,
+                "pressure": 147.6,
+                "wind_u": 7.96,
+                "wind_v": 6.22,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.60978,
+                    46.95376,
+                    13755
+                ]
+            },
+            "properties": {
+                "time": 1775185168,
+                "gpheight": 13752,
+                "temp": 222.77,
+                "dewpoint": 190.31,
+                "pressure": 145.4,
+                "wind_u": 8.97,
+                "wind_v": 5.83,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.61234,
+                    46.95471,
+                    13856.1
+                ]
+            },
+            "properties": {
+                "time": 1775185188,
+                "gpheight": 13853,
+                "temp": 222.41,
+                "dewpoint": 190.39,
+                "pressure": 143.1,
+                "wind_u": 9.36,
+                "wind_v": 5.19,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.61465,
+                    46.95576,
+                    13957.1
+                ]
+            },
+            "properties": {
+                "time": 1775185208,
+                "gpheight": 13954,
+                "temp": 222.42,
+                "dewpoint": 190.09,
+                "pressure": 140.9,
+                "wind_u": 8.46,
+                "wind_v": 5.7,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.61668,
+                    46.95669,
+                    14061.2
+                ]
+            },
+            "properties": {
+                "time": 1775185228,
+                "gpheight": 14058,
+                "temp": 222.79,
+                "dewpoint": 190.45,
+                "pressure": 138.7,
+                "wind_u": 7.46,
+                "wind_v": 5.03,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.61857,
+                    46.95757,
+                    14165.2
+                ]
+            },
+            "properties": {
+                "time": 1775185248,
+                "gpheight": 14162,
+                "temp": 221.78,
+                "dewpoint": 190.24,
+                "pressure": 136.5,
+                "wind_u": 6.79,
+                "wind_v": 4.41,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.61928,
+                    46.95789,
+                    14204.2
+                ]
+            },
+            "properties": {
+                "time": 1775185256,
+                "gpheight": 14201,
+                "temp": 221.44,
+                "dewpoint": 190.03,
+                "pressure": 135.7,
+                "wind_u": 6.21,
+                "wind_v": 4.03,
+                "flag": 2048
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.62031,
+                    46.9583,
+                    14273.3
+                ]
+            },
+            "properties": {
+                "time": 1775185270,
+                "gpheight": 14270,
+                "temp": 221.49,
+                "dewpoint": 189.79,
+                "pressure": 134.2,
+                "wind_u": 5.13,
+                "wind_v": 4.31,
+                "flag": 2048
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.62148,
+                    46.95928,
+                    14373.3
+                ]
+            },
+            "properties": {
+                "time": 1775185290,
+                "gpheight": 14370,
+                "temp": 221.93,
+                "dewpoint": 190.1,
+                "pressure": 132.2,
+                "wind_u": 4.65,
+                "wind_v": 6.64,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.62185,
+                    46.95967,
+                    14406.3
+                ]
+            },
+            "properties": {
+                "time": 1775185296,
+                "gpheight": 14403,
+                "temp": 221.79,
+                "dewpoint": 190.1,
+                "pressure": 131.5,
+                "wind_u": 4.66,
+                "wind_v": 7.46,
+                "flag": 2048
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.62319,
+                    46.96126,
+                    14509.4
+                ]
+            },
+            "properties": {
+                "time": 1775185316,
+                "gpheight": 14506,
+                "temp": 221.59,
+                "dewpoint": 190.21,
+                "pressure": 129.4,
+                "wind_u": 5.77,
+                "wind_v": 9.6,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.62472,
+                    46.96302,
+                    14610.4
+                ]
+            },
+            "properties": {
+                "time": 1775185336,
+                "gpheight": 14607,
+                "temp": 221.61,
+                "dewpoint": 190.08,
+                "pressure": 127.4,
+                "wind_u": 5.4,
+                "wind_v": 9.35,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.62611,
+                    46.96454,
+                    14710.5
+                ]
+            },
+            "properties": {
+                "time": 1775185355,
+                "gpheight": 14707,
+                "temp": 222.37,
+                "dewpoint": 190.08,
+                "pressure": 125.5,
+                "wind_u": 5.59,
+                "wind_v": 8.29,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.62693,
+                    46.96529,
+                    14766.5
+                ]
+            },
+            "properties": {
+                "time": 1775185366,
+                "gpheight": 14763,
+                "temp": 222.49,
+                "dewpoint": 190.05,
+                "pressure": 124.4,
+                "wind_u": 5.64,
+                "wind_v": 7.77,
+                "flag": 8192
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.62841,
+                    46.96666,
+                    14870.5
+                ]
+            },
+            "properties": {
+                "time": 1775185386,
+                "gpheight": 14867,
+                "temp": 222.26,
+                "dewpoint": 190.14,
+                "pressure": 122.5,
+                "wind_u": 5.3,
+                "wind_v": 8.83,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.62951,
+                    46.96811,
+                    14948.6
+                ]
+            },
+            "properties": {
+                "time": 1775185402,
+                "gpheight": 14945,
+                "temp": 222.07,
+                "dewpoint": 190.14,
+                "pressure": 121,
+                "wind_u": 5.82,
+                "wind_v": 10.5,
+                "flag": 2048
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.63134,
+                    46.97016,
+                    15049.6
+                ]
+            },
+            "properties": {
+                "time": 1775185423,
+                "gpheight": 15046,
+                "temp": 221.43,
+                "dewpoint": 189.82,
+                "pressure": 119.1,
+                "wind_u": 7.52,
+                "wind_v": 10.36,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.63364,
+                    46.97212,
+                    15152.7
+                ]
+            },
+            "properties": {
+                "time": 1775185444,
+                "gpheight": 15149,
+                "temp": 221.43,
+                "dewpoint": 189.7,
+                "pressure": 117.2,
+                "wind_u": 8.81,
+                "wind_v": 10.49,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.63627,
+                    46.97405,
+                    15256.7
+                ]
+            },
+            "properties": {
+                "time": 1775185465,
+                "gpheight": 15253,
+                "temp": 220.76,
+                "dewpoint": 189.38,
+                "pressure": 115.4,
+                "wind_u": 10.43,
+                "wind_v": 10.07,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.63729,
+                    46.97471,
+                    15289.7
+                ]
+            },
+            "properties": {
+                "time": 1775185472,
+                "gpheight": 15286,
+                "temp": 220.73,
+                "dewpoint": 189.25,
+                "pressure": 114.8,
+                "wind_u": 10.57,
+                "wind_v": 10.21,
+                "flag": 2048
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.64019,
+                    46.97655,
+                    15389.8
+                ]
+            },
+            "properties": {
+                "time": 1775185493,
+                "gpheight": 15386,
+                "temp": 220.32,
+                "dewpoint": 188.91,
+                "pressure": 113,
+                "wind_u": 10.72,
+                "wind_v": 9,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.6433,
+                    46.97808,
+                    15489.8
+                ]
+            },
+            "properties": {
+                "time": 1775185514,
+                "gpheight": 15486,
+                "temp": 220.64,
+                "dewpoint": 188.83,
+                "pressure": 111.3,
+                "wind_u": 11.83,
+                "wind_v": 7.11,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.64538,
+                    46.97884,
+                    15550.9
+                ]
+            },
+            "properties": {
+                "time": 1775185527,
+                "gpheight": 15547,
+                "temp": 220.5,
+                "dewpoint": 188.78,
+                "pressure": 110.2,
+                "wind_u": 11.21,
+                "wind_v": 5.96,
+                "flag": 2048
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.64801,
+                    46.97979,
+                    15655.9
+                ]
+            },
+            "properties": {
+                "time": 1775185548,
+                "gpheight": 15652,
+                "temp": 220.76,
+                "dewpoint": 188.89,
+                "pressure": 108.5,
+                "wind_u": 7.85,
+                "wind_v": 5.7,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.64976,
+                    46.98103,
+                    15760
+                ]
+            },
+            "properties": {
+                "time": 1775185568,
+                "gpheight": 15756,
+                "temp": 220.5,
+                "dewpoint": 188.91,
+                "pressure": 106.7,
+                "wind_u": 6.56,
+                "wind_v": 7.55,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.6504,
+                    46.98159,
+                    15803
+                ]
+            },
+            "properties": {
+                "time": 1775185576,
+                "gpheight": 15799,
+                "temp": 220.19,
+                "dewpoint": 188.84,
+                "pressure": 106,
+                "wind_u": 6.71,
+                "wind_v": 8.59,
+                "flag": 2048
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.65226,
+                    46.98329,
+                    15906
+                ]
+            },
+            "properties": {
+                "time": 1775185595,
+                "gpheight": 15902,
+                "temp": 219.32,
+                "dewpoint": 188.32,
+                "pressure": 104.3,
+                "wind_u": 8.12,
+                "wind_v": 10.03,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.6544,
+                    46.98495,
+                    16007.1
+                ]
+            },
+            "properties": {
+                "time": 1775185614,
+                "gpheight": 16003,
+                "temp": 219.11,
+                "dewpoint": 188.05,
+                "pressure": 102.7,
+                "wind_u": 8.2,
+                "wind_v": 8.2,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.65643,
+                    46.98615,
+                    16107.2
+                ]
+            },
+            "properties": {
+                "time": 1775185634,
+                "gpheight": 16103,
+                "temp": 218.67,
+                "dewpoint": 187.73,
+                "pressure": 101.1,
+                "wind_u": 7.86,
+                "wind_v": 5.51,
+                "flag": 0
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "Point",
+                "coordinates": [
+                    15.65793,
+                    46.98676,
+                    16178.2
+                ]
+            },
+            "properties": {
+                "time": 1775185649,
+                "gpheight": 16174,
+                "temp": 218.35,
+                "dewpoint": 187.44,
+                "pressure": 100,
+                "wind_u": 6.82,
+                "wind_v": 3.78,
+                "flag": 79872
+            }
+        },
+        {
+            "type": "Feature",
+            "geometry": {
+                "type": "LineString",
+                "coordinates": [
+                    [
+                        15.44706,
+                        46.99396,
+                        338
+                    ],
+                    [
+                        15.44776,
+                        46.99294,
+                        439
+                    ],
+                    [
+                        15.44824,
+                        46.9919,
+                        552
+                    ],
+                    [
+                        15.44983,
+                        46.98974,
+                        653
+                    ],
+                    [
+                        15.45102,
+                        46.98783,
+                        747
+                    ],
+                    [
+                        15.45216,
+                        46.98583,
+                        852
+                    ],
+                    [
+                        15.45338,
+                        46.9836,
+                        952
+                    ],
+                    [
+                        15.45461,
+                        46.98111,
+                        1052
+                    ],
+                    [
+                        15.45472,
+                        46.98081,
+                        1064
+                    ],
+                    [
+                        15.45516,
+                        46.97956,
+                        1116
+                    ],
+                    [
+                        15.45558,
+                        46.97751,
+                        1218
+                    ],
+                    [
+                        15.45576,
+                        46.9756,
+                        1321
+                    ],
+                    [
+                        15.45577,
+                        46.9752,
+                        1338
+                    ],
+                    [
+                        15.45563,
+                        46.9735,
+                        1433
+                    ],
+                    [
+                        15.45522,
+                        46.97142,
+                        1535
+                    ],
+                    [
+                        15.45408,
+                        46.96955,
+                        1638
+                    ],
+                    [
+                        15.45254,
+                        46.96704,
+                        1742
+                    ],
+                    [
+                        15.45094,
+                        46.96487,
+                        1844.1
+                    ],
+                    [
+                        15.4502,
+                        46.96403,
+                        1893.1
+                    ],
+                    [
+                        15.44984,
+                        46.96356,
+                        1920.1
+                    ],
+                    [
+                        15.44797,
+                        46.96153,
+                        2022.1
+                    ],
+                    [
+                        15.44653,
+                        46.96024,
+                        2100.1
+                    ],
+                    [
+                        15.44473,
+                        46.95875,
+                        2202.1
+                    ],
+                    [
+                        15.44295,
+                        46.95725,
+                        2305.1
+                    ],
+                    [
+                        15.44132,
+                        46.9559,
+                        2405.1
+                    ],
+                    [
+                        15.44001,
+                        46.9551,
+                        2478.1
+                    ],
+                    [
+                        15.43812,
+                        46.95372,
+                        2582.1
+                    ],
+                    [
+                        15.43797,
+                        46.95357,
+                        2593.1
+                    ],
+                    [
+                        15.43655,
+                        46.95183,
+                        2694.1
+                    ],
+                    [
+                        15.43636,
+                        46.95158,
+                        2708.1
+                    ],
+                    [
+                        15.43506,
+                        46.94973,
+                        2812.1
+                    ],
+                    [
+                        15.4336,
+                        46.94818,
+                        2889.1
+                    ],
+                    [
+                        15.43263,
+                        46.9468,
+                        2972.1
+                    ],
+                    [
+                        15.43132,
+                        46.94495,
+                        3074.2
+                    ],
+                    [
+                        15.43027,
+                        46.94325,
+                        3177.2
+                    ],
+                    [
+                        15.42994,
+                        46.94265,
+                        3217.2
+                    ],
+                    [
+                        15.42927,
+                        46.94124,
+                        3319.2
+                    ],
+                    [
+                        15.42848,
+                        46.9401,
+                        3421.2
+                    ],
+                    [
+                        15.42751,
+                        46.93901,
+                        3522.2
+                    ],
+                    [
+                        15.42649,
+                        46.93811,
+                        3622.2
+                    ],
+                    [
+                        15.42582,
+                        46.93719,
+                        3722.2
+                    ],
+                    [
+                        15.42506,
+                        46.93615,
+                        3827.2
+                    ],
+                    [
+                        15.42386,
+                        46.93512,
+                        3929.2
+                    ],
+                    [
+                        15.42277,
+                        46.93418,
+                        4031.3
+                    ],
+                    [
+                        15.42199,
+                        46.93355,
+                        4102.3
+                    ],
+                    [
+                        15.42124,
+                        46.93315,
+                        4147.3
+                    ],
+                    [
+                        15.42124,
+                        46.93315,
+                        4150.3
+                    ],
+                    [
+                        15.41922,
+                        46.93191,
+                        4254.3
+                    ],
+                    [
+                        15.41843,
+                        46.93101,
+                        4356.3
+                    ],
+                    [
+                        15.41842,
+                        46.93086,
+                        4370.3
+                    ],
+                    [
+                        15.41804,
+                        46.92982,
+                        4472.3
+                    ],
+                    [
+                        15.4178,
+                        46.92885,
+                        4544.3
+                    ],
+                    [
+                        15.41809,
+                        46.92803,
+                        4612.3
+                    ],
+                    [
+                        15.41853,
+                        46.92669,
+                        4716.4
+                    ],
+                    [
+                        15.41901,
+                        46.92552,
+                        4820.4
+                    ],
+                    [
+                        15.41971,
+                        46.92449,
+                        4923.4
+                    ],
+                    [
+                        15.42045,
+                        46.92369,
+                        5027.4
+                    ],
+                    [
+                        15.42118,
+                        46.92327,
+                        5090.4
+                    ],
+                    [
+                        15.42202,
+                        46.92299,
+                        5192.4
+                    ],
+                    [
+                        15.4224,
+                        46.92305,
+                        5294.4
+                    ],
+                    [
+                        15.42286,
+                        46.92329,
+                        5394.5
+                    ],
+                    [
+                        15.42313,
+                        46.92348,
+                        5443.5
+                    ],
+                    [
+                        15.42349,
+                        46.92372,
+                        5515.5
+                    ],
+                    [
+                        15.42362,
+                        46.92423,
+                        5618.5
+                    ],
+                    [
+                        15.42383,
+                        46.92462,
+                        5689.5
+                    ],
+                    [
+                        15.42417,
+                        46.92518,
+                        5792.5
+                    ],
+                    [
+                        15.4247,
+                        46.92566,
+                        5895.6
+                    ],
+                    [
+                        15.42485,
+                        46.92582,
+                        5923.6
+                    ],
+                    [
+                        15.42561,
+                        46.92613,
+                        6027.6
+                    ],
+                    [
+                        15.42658,
+                        46.92628,
+                        6129.6
+                    ],
+                    [
+                        15.42751,
+                        46.92624,
+                        6233.6
+                    ],
+                    [
+                        15.42816,
+                        46.92626,
+                        6318.6
+                    ],
+                    [
+                        15.42845,
+                        46.92618,
+                        6420.7
+                    ],
+                    [
+                        15.42874,
+                        46.92601,
+                        6473.7
+                    ],
+                    [
+                        15.4294,
+                        46.92561,
+                        6575.7
+                    ],
+                    [
+                        15.42992,
+                        46.92527,
+                        6676.7
+                    ],
+                    [
+                        15.43028,
+                        46.92505,
+                        6779.7
+                    ],
+                    [
+                        15.43065,
+                        46.92501,
+                        6880.8
+                    ],
+                    [
+                        15.4307,
+                        46.92501,
+                        6902.8
+                    ],
+                    [
+                        15.43101,
+                        46.92507,
+                        7004.8
+                    ],
+                    [
+                        15.43145,
+                        46.92526,
+                        7105.8
+                    ],
+                    [
+                        15.43155,
+                        46.92531,
+                        7118.8
+                    ],
+                    [
+                        15.4323,
+                        46.9256,
+                        7218.8
+                    ],
+                    [
+                        15.43347,
+                        46.92581,
+                        7311.9
+                    ],
+                    [
+                        15.43491,
+                        46.92621,
+                        7411.9
+                    ],
+                    [
+                        15.43611,
+                        46.92678,
+                        7488.9
+                    ],
+                    [
+                        15.43783,
+                        46.92756,
+                        7590.9
+                    ],
+                    [
+                        15.43876,
+                        46.92796,
+                        7640.9
+                    ],
+                    [
+                        15.4407,
+                        46.92872,
+                        7742
+                    ],
+                    [
+                        15.44288,
+                        46.92955,
+                        7844
+                    ],
+                    [
+                        15.44511,
+                        46.9301,
+                        7944
+                    ],
+                    [
+                        15.44744,
+                        46.93055,
+                        8045
+                    ],
+                    [
+                        15.44929,
+                        46.93073,
+                        8151.1
+                    ],
+                    [
+                        15.45082,
+                        46.93088,
+                        8252.1
+                    ],
+                    [
+                        15.45267,
+                        46.93067,
+                        8353.1
+                    ],
+                    [
+                        15.4547,
+                        46.93094,
+                        8454.1
+                    ],
+                    [
+                        15.45708,
+                        46.93097,
+                        8559.2
+                    ],
+                    [
+                        15.45924,
+                        46.93092,
+                        8659.2
+                    ],
+                    [
+                        15.4606,
+                        46.93068,
+                        8727.2
+                    ],
+                    [
+                        15.46078,
+                        46.93066,
+                        8734.2
+                    ],
+                    [
+                        15.46448,
+                        46.93001,
+                        8836.2
+                    ],
+                    [
+                        15.46893,
+                        46.92928,
+                        8937.3
+                    ],
+                    [
+                        15.47318,
+                        46.92876,
+                        9037.3
+                    ],
+                    [
+                        15.47472,
+                        46.92859,
+                        9072.3
+                    ],
+                    [
+                        15.47894,
+                        46.92827,
+                        9176.3
+                    ],
+                    [
+                        15.47987,
+                        46.92826,
+                        9199.4
+                    ],
+                    [
+                        15.48273,
+                        46.92817,
+                        9267.4
+                    ],
+                    [
+                        15.48737,
+                        46.92804,
+                        9368.4
+                    ],
+                    [
+                        15.4894,
+                        46.92789,
+                        9412.4
+                    ],
+                    [
+                        15.4943,
+                        46.9276,
+                        9513.4
+                    ],
+                    [
+                        15.49942,
+                        46.9271,
+                        9614.5
+                    ],
+                    [
+                        15.50466,
+                        46.92641,
+                        9717.5
+                    ],
+                    [
+                        15.50675,
+                        46.92618,
+                        9755.5
+                    ],
+                    [
+                        15.51188,
+                        46.9257,
+                        9857.6
+                    ],
+                    [
+                        15.51659,
+                        46.92529,
+                        9959.6
+                    ],
+                    [
+                        15.52139,
+                        46.92479,
+                        10060.6
+                    ],
+                    [
+                        15.52592,
+                        46.92381,
+                        10163.7
+                    ],
+                    [
+                        15.52842,
+                        46.92313,
+                        10232.7
+                    ],
+                    [
+                        15.52888,
+                        46.923,
+                        10243.7
+                    ],
+                    [
+                        15.53247,
+                        46.92209,
+                        10345.7
+                    ],
+                    [
+                        15.53517,
+                        46.92161,
+                        10424.7
+                    ],
+                    [
+                        15.53793,
+                        46.92113,
+                        10525.8
+                    ],
+                    [
+                        15.53819,
+                        46.92111,
+                        10539.8
+                    ],
+                    [
+                        15.53968,
+                        46.92097,
+                        10619.8
+                    ],
+                    [
+                        15.54054,
+                        46.92129,
+                        10676.8
+                    ],
+                    [
+                        15.54097,
+                        46.92181,
+                        10732.8
+                    ],
+                    [
+                        15.54116,
+                        46.92324,
+                        10823.9
+                    ],
+                    [
+                        15.54129,
+                        46.92573,
+                        10926.9
+                    ],
+                    [
+                        15.54161,
+                        46.92667,
+                        10963.9
+                    ],
+                    [
+                        15.54334,
+                        46.92894,
+                        11065
+                    ],
+                    [
+                        15.5456,
+                        46.93107,
+                        11165
+                    ],
+                    [
+                        15.54824,
+                        46.93258,
+                        11269
+                    ],
+                    [
+                        15.54936,
+                        46.93282,
+                        11311
+                    ],
+                    [
+                        15.55208,
+                        46.93346,
+                        11412.1
+                    ],
+                    [
+                        15.55518,
+                        46.93478,
+                        11512.1
+                    ],
+                    [
+                        15.55721,
+                        46.93524,
+                        11577.1
+                    ],
+                    [
+                        15.56011,
+                        46.93585,
+                        11674.2
+                    ],
+                    [
+                        15.56316,
+                        46.93626,
+                        11775.2
+                    ],
+                    [
+                        15.56624,
+                        46.93676,
+                        11877.3
+                    ],
+                    [
+                        15.56864,
+                        46.93719,
+                        11978.3
+                    ],
+                    [
+                        15.57065,
+                        46.93772,
+                        12080.3
+                    ],
+                    [
+                        15.57309,
+                        46.93841,
+                        12185.4
+                    ],
+                    [
+                        15.57589,
+                        46.93897,
+                        12285.4
+                    ],
+                    [
+                        15.57604,
+                        46.939,
+                        12290.4
+                    ],
+                    [
+                        15.57908,
+                        46.93965,
+                        12393.5
+                    ],
+                    [
+                        15.58199,
+                        46.94068,
+                        12494.5
+                    ],
+                    [
+                        15.5847,
+                        46.94188,
+                        12594.5
+                    ],
+                    [
+                        15.58765,
+                        46.94304,
+                        12697.6
+                    ],
+                    [
+                        15.59,
+                        46.94412,
+                        12800.6
+                    ],
+                    [
+                        15.59096,
+                        46.9447,
+                        12851.6
+                    ],
+                    [
+                        15.59276,
+                        46.94578,
+                        12951.7
+                    ],
+                    [
+                        15.59466,
+                        46.9465,
+                        13054.7
+                    ],
+                    [
+                        15.59585,
+                        46.94699,
+                        13115.8
+                    ],
+                    [
+                        15.59802,
+                        46.94781,
+                        13215.8
+                    ],
+                    [
+                        15.59983,
+                        46.94878,
+                        13318.8
+                    ],
+                    [
+                        15.60214,
+                        46.94976,
+                        13419.9
+                    ],
+                    [
+                        15.60469,
+                        46.95099,
+                        13521.9
+                    ],
+                    [
+                        15.60528,
+                        46.95133,
+                        13549.9
+                    ],
+                    [
+                        15.60747,
+                        46.95262,
+                        13654
+                    ],
+                    [
+                        15.60978,
+                        46.95376,
+                        13755
+                    ],
+                    [
+                        15.61234,
+                        46.95471,
+                        13856.1
+                    ],
+                    [
+                        15.61465,
+                        46.95576,
+                        13957.1
+                    ],
+                    [
+                        15.61668,
+                        46.95669,
+                        14061.2
+                    ],
+                    [
+                        15.61857,
+                        46.95757,
+                        14165.2
+                    ],
+                    [
+                        15.61928,
+                        46.95789,
+                        14204.2
+                    ],
+                    [
+                        15.62031,
+                        46.9583,
+                        14273.3
+                    ],
+                    [
+                        15.62148,
+                        46.95928,
+                        14373.3
+                    ],
+                    [
+                        15.62185,
+                        46.95967,
+                        14406.3
+                    ],
+                    [
+                        15.62319,
+                        46.96126,
+                        14509.4
+                    ],
+                    [
+                        15.62472,
+                        46.96302,
+                        14610.4
+                    ],
+                    [
+                        15.62611,
+                        46.96454,
+                        14710.5
+                    ],
+                    [
+                        15.62693,
+                        46.96529,
+                        14766.5
+                    ],
+                    [
+                        15.62841,
+                        46.96666,
+                        14870.5
+                    ],
+                    [
+                        15.62951,
+                        46.96811,
+                        14948.6
+                    ],
+                    [
+                        15.63134,
+                        46.97016,
+                        15049.6
+                    ],
+                    [
+                        15.63364,
+                        46.97212,
+                        15152.7
+                    ],
+                    [
+                        15.63627,
+                        46.97405,
+                        15256.7
+                    ],
+                    [
+                        15.63729,
+                        46.97471,
+                        15289.7
+                    ],
+                    [
+                        15.64019,
+                        46.97655,
+                        15389.8
+                    ],
+                    [
+                        15.6433,
+                        46.97808,
+                        15489.8
+                    ],
+                    [
+                        15.64538,
+                        46.97884,
+                        15550.9
+                    ],
+                    [
+                        15.64801,
+                        46.97979,
+                        15655.9
+                    ],
+                    [
+                        15.64976,
+                        46.98103,
+                        15760
+                    ],
+                    [
+                        15.6504,
+                        46.98159,
+                        15803
+                    ],
+                    [
+                        15.65226,
+                        46.98329,
+                        15906
+                    ],
+                    [
+                        15.6544,
+                        46.98495,
+                        16007.1
+                    ],
+                    [
+                        15.65643,
+                        46.98615,
+                        16107.2
+                    ],
+                    [
+                        15.65793,
+                        46.98676,
+                        16178.2
+                    ]
+                ]
+            },
+            "properties": {}
+        }
+    ]
+}

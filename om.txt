@@ -1,0 +1,1 @@
+https://api.open-meteo.com/v1/forecast?latitude=47.14062118863547&longitude=15.413994494869872&hourly=wind_speed_10m,wind_direction_10m,wind_gusts_10m&timezone=GMT&forecast_days=1&models=geosphere_arome_austria
