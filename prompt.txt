@@ -1,0 +1,18 @@
+Ich plane eine Fahrt mit dem Heißluftballon am 4. April, 6 Uhr morgens Lokalzeit.
+
+Startort ist Statteg nördlich von Graz.
+Geplante Fahrtdauer 2 Stunden.
+
+
+In der Beilage der Radiosondenaufstieg vom 3. April um 4h morgens.
+
+Weiters VertikalProfil-Vorhersagen mit dem Wettermodell Icon-D2 für 6, 7 und 8 Uhr 4. April lokal.
+
+Schätze die Fahrbedingungen ein und weise mich auf eventuelle Gefahren hin.
+
+besonders interessiert bin ich an:
+- Bodenwind bei Start und Landung.
+- Turbulenz und Windscherungen.
+- Sicht und Bewölkung
+
+Verwende gegebenenfalls den Open-Meteo MCP Server für weitere Abfragen.
