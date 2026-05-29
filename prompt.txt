@@ -1,18 +1,14 @@
-Ich plane eine Fahrt mit dem Heißluftballon am 30. Mai, 6 Uhr morgens Lokalzeit.
+Ich plane eine Fahrt mit dem Heißluftballon am 31. Mai, 6 Uhr morgens Lokalzeit.
 
 Startort ist Stiwoll nördlich von Graz.
 Geplante Fahrtdauer 2 Stunden.
-
-
-In der Beilage der letzte Radiosondenaufstieg von Graz.
-
-Weiters VertikalProfil-Vorhersagen mit dem Wettermodell Icon-D2 für 6, 7 und 8 Uhr lokal.
 
 Schätze die Fahrbedingungen ein und weise mich auf eventuelle Gefahren hin.
 
 besonders interessiert bin ich an:
 - Bodenwind bei Start und Landung.
-- Turbulenz und Windscherungen.
+- Turbulenz und Windscherungen: detailliert nach Richtungs- und Geschwindigkeitsscherungen.
 - Sicht und Bewölkung
 
 Verwende gegebenenfalls den Open-Meteo MCP Server für weitere Abfragen.
+

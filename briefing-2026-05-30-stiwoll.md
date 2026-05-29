@@ -34,6 +34,9 @@ massiv um 08:00 (Böe 3× Mittel). Einzelböen 2,6 m/s sind absolut harmlos, abe
 
 ### 2. Höhenwind & Drift (ICON-Profil)
 
+**Betrachteter Fahrthöhenbereich (Rule, saisonal):** Sommer (Apr–Sep) → Boden bis
+**2000 m AGL.** Analysebereich, keine Höhenvorgabe (ADR 0001). Profil deckt ihn ab.
+
 | Höhe AGL | Wind | Richtung |
 | --- | --- | --- |
 | Boden | 0,8 m/s (3) | NNW 329° |
@@ -44,8 +47,24 @@ massiv um 08:00 (Böe 3× Mittel). Einzelböen 2,6 m/s sind absolut harmlos, abe
 | 1175 m | 8,5 m/s (31) | NNW 343° |
 | 1936 m | 9,7 m/s (35) | NNW 343° |
 
-**Strong-wind-Band (Rule 2):** über ~700 m AGL >6,7 m/s, über 1000 m ~8–10 m/s.
-*Das ist ein Hinweis, keine Höhenvorgabe — die maximale Fahrhöhe entscheidest du.*
+**Druckflächen-Profil (Open-Meteo ICON-D2, direkt; Rule):** zur Gegenprobe und
+Abdeckung des ganzen Höhenbereichs. m AGL = Geopotential − 507 m.
+
+| Level | Höhe AGL | 06:00 | 07:00 | 08:00 |
+| --- | --- | --- | --- | --- |
+| 950 hPa | ~108 m | 1,2 m/s NW 322° | 0,9 m/s NW 315° | 0,8 m/s N 360° |
+| 925 hPa | ~336 m | 3,1 m/s NNW 333° | 2,9 m/s NNW 331° | 2,6 m/s NNW 340° |
+| 900 hPa | ~570 m | 5,0 m/s NNW 336° | 4,9 m/s NNW 334° | 4,6 m/s NNW 336° |
+| 850 hPa | ~1053 m | 8,9 m/s NNW 337° | 8,9 m/s NNW 336° | 8,4 m/s NNW 334° |
+| 800 hPa | ~1558 m | 8,0 m/s NNW 340° | 8,1 m/s NNW 337° | 7,8 m/s NNW 335° |
+| 700 hPa | ~2653 m | 6,2 m/s N 346° | 6,4 m/s N 341° | 6,6 m/s N 337° |
+
+Beide Quellen **konsistent** (850 hPa ~8,9 m/s NNW ≈ beigelegtes Profil ~8,5 m/s bei
+1175 m) → Vertrauen hoch.
+
+**Strong-wind-Band (Rule 2):** über ~700 m AGL >6,7 m/s, über 1000 m ~8–10 m/s, Maximum
+um 850 hPa (~1050 m). *Das ist ein Hinweis, keine Höhenvorgabe — die maximale Fahrhöhe
+entscheidest du.*
 
 ---
 
@@ -88,7 +107,30 @@ Graz-Stadt und den Flughafen Graz LOWG (46,99 N / 15,44 E).**
 
 ---
 
-### 6. „Be on the ground by" — Thermik-Onset (Rule 7)
+### 6. Niederschlag Vortag/Nacht (24-h-Rückblick, Rule)
+
+24 h vor Start (29.5. 06:00 – 30.5. 06:00): **0 mm, durchgehend trocken.** Kein Regen am
+Vortag oder über Nacht.
+
+- **Nebel-Verstärkung:** keine — trockener Boden, kein Feuchteeintrag. Nebel-Verdikt
+  (Abschnitt 5) bleibt unverändert „kein Nebel".
+- **Reststabilität:** keine post-frontale/post-konvektive Restaktivität in der Nacht.
+- **Boden & Logistik:** Start-/Landefeld trocken; Bergung unproblematisch.
+
+---
+
+### 7. Gewitterneigung (graduiert, Rule + ADR 0002)
+
+- **Im Fenster (06–08):** CAPE = 0 → **vernachlässigbar.**
+- **Tagesverlauf:** Peak ~170 J/kg nachmittags, weather_code 3 (bedeckt), **keine
+  Donner-Codes (95/96/99).** Lifted Index / CIN in ICON-D2 hier nicht verfügbar (null) —
+  Bewertung auf CAPE + weather_code.
+- **Grad: vernachlässigbar im Fenster, niedrig-moderat nachmittags.** Weit unter der
+  No-Go-Schwelle (CAPE >~500 / Donner <3 h). **Kein Gewitter-No-Go.**
+
+---
+
+### 8. „Be on the ground by" — Thermik-Onset (Rule 7)
 
 CAPE-Verlauf: **0 J/kg bis 08:00**, dann ansteigend (10–20 J/kg ab 13:00, 170 J/kg
 nachmittags). Böen-Trend: Spread bricht ab 07:00 auf. **Thermik-Onset ~ kurz nach 08:00.**
@@ -98,7 +140,7 @@ nachmittags). Böen-Trend: Spread bricht ab 07:00 auf. **Thermik-Onset ~ kurz na
 
 ---
 
-### 7. Gesamtbewertung
+### 9. Gesamtbewertung
 
 | Kriterium | Bewertung |
 | --- | --- |
@@ -106,6 +148,8 @@ nachmittags). Böen-Trend: Spread bricht ab 07:00 auf. **Thermik-Onset ~ kurz na
 | Bodenböen-Variabilität | ⚠️ Flag ab 07:00, stark um 08:00 |
 | Sicht / Bewölkung | ✅ >40 km, wolkenlos |
 | Nebel | ✅ keiner (Spread 5,3 °C) |
+| Niederschlag Vortag/Nacht | ✅ 0 mm, trocken |
+| Gewitterneigung | ✅ vernachlässigbar im Fenster (kein No-Go) |
 | Konvektion früh | ✅ CAPE 0 bis 08:00 |
 | Scherung 500–1000 m | ⚠️ moderat, gleichmäßig |
 | Wind >700 m AGL | ⚠️ >6,7 m/s (Strong-Band-Flag) |
