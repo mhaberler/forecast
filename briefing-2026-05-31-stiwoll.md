@@ -1,53 +1,56 @@
 ## Ballonfahrt-Briefing: Stiwoll, 31. Mai 2026, 06:00–08:00 MESZ (2 h)
 
-*Stiwoll 47,10 °N / 15,217 °E, 501 m MSL. Winde m/s (km/h in Klammern), Höhen m AGL.*
-*Erstellt nach den Regeln in [CONTEXT.md](CONTEXT.md) und [ADR 0001](docs/adr/0001-briefing-flags-but-does-not-clear.md).*
+*Stiwoll 47,10 °N / 15,217 °E, 501 m MSL (Modell-Gitter 507 m). Winde m/s (km/h in
+Klammern), Höhen m AGL. Erstellt nach [CONTEXT.md](CONTEXT.md) + ADR 0001/0002/0003.*
+
+**Modell-Stack (ADR 0003, zwei Spines):**
+
+- **Boden (Wind, Temp, Niederschlag, Böen) → GeoSphere AROME-Austria** (2,5 km) — primär.
+- **Höhe (Druckflächen-Wind, Drift, CAPE) → ICON-D2.**
+- **Météo-France AROME:** Range-Check → **deckt Stiwoll NICHT** → kein Beitrag.
+- **Konfidenz:** ICON-D2-Ensemble (`icon_d2_eps`, 20 Member) + Cross-Model GeoSphere↔ICON.
 
 ---
 
-### ⚠️ Datenlage (Rule 1)
+### 1. Forecast-Konfidenz (Rule)
 
-- **Keine Beilagen** (keine Radiosonde, kein Profil-File) → komplett aus **Open-Meteo
-  ICON-D2**, Gitterpunkt Stiwoll (507 m). Provenienz: alle Werte Modell, keine Messung
-  zur Bestätigung.
-- **Rand des Modelllaufs:** dieser ICON-D2-Lauf reicht nur bis ~31.5. 09:00 lokal. Das
-  Fenster 06–08 ist gerade noch drin, aber **knapp am Vorhersagehorizont** → vor dem
-  Start mit einem **frischen Lauf neu prüfen** (Rule-4-Geist: keine Messung, also gilt
-  Modell-Unsicherheit umso mehr).
+| Signal | Befund |
+| --- | --- |
+| ICON-D2-Ensemble 06:00 | Wind 0,6–2,0 (Mittel 1,4) · Böe **1,6–5,4** · CAPE 0 · Niedersch. 0–0,1 |
+| Cross-Model GeoSphere↔ICON | Boden-Mittelwind einig (~1,1–1,5). Divergenz: **Böen** — GeoSphere bis 4,0, ICON bis 2,6, Ensemble-Max 5,4 |
+
+**Konfidenz: mittel.** Ensemble bei Böen breiter gestreut (1,6–5,4 m/s), Modelle bei der
+Böenamplitude uneinig → Bodenböen-Verdikt konditional, frischen Lauf gegenchecken.
 
 ---
 
-### 1. Bodenwind Start & Landung (Rule 3 — 3-m/s-Skala)
+### 2. Bodenwind Start & Landung (GeoSphere primär; Rule 3 — 3-m/s-Skala)
 
 | Zeit | Mittel 10 m | Böe | Spread | Richtung | Verdikt |
 | --- | --- | --- | --- | --- | --- |
-| 06:00 | 1,5 m/s (5,4) | 3,7 m/s (13,3) | **146 %** | 357° N | ✅ ideal — ⚠️ **Böenflag** |
-| 07:00 | 1,3 m/s (4,7) | 2,8 m/s (10,1) | **115 %** | 4° N | ✅ ideal — ⚠️ **Böenflag** |
-| 08:00 | 0,7 m/s (2,6) | 1,7 m/s (6,1) | **135 %** | 16° NNE | ✅ ideal — ⚠️ Böenflag |
+| 06:00 | 1,1 m/s | 4,0 m/s | 264 % | 335° NW | ✅ ideal — ⚠️ **Böenflag** |
+| 07:00 | 0,7 m/s | 2,4 m/s | 243 % | 349° N | ✅ ideal — ⚠️ Böenflag |
+| 08:00 | 0,3 m/s | 1,3 m/s | 333 % | 357° N | ✅ ideal — ⚠️ Böenflag |
 
-Mittelwind **ideal** (≤1,5 m/s). **Aber: Böenflag durchgehend, schon ab 06:00 (Rule 3).**
-Anders als am 30. Mai sind die Böen hier von Anfang an böig — Böe 3,7 m/s gegen Mittel
-1,5 m/s. 3,7 m/s ist beim Aufrüsten/Start die kritischere Zahl: **knapp unter der
-4-m/s-No-Go-Linie.** Einzelne stärkere Böen beim Füllen/Start nicht ausschließen. Wind
-aus **Nord** (gegen 30. Mai: NNW).
+Mittelwind **ideal** (≤1,1 m/s). **Böenflag durchgehend.** GeoSphere-Böe 06:00 = 4,0 m/s
+(an der No-Go-Linie); Ensemble-Oberkante sogar 5,4 m/s → **konfidenz-bedingt vorsichtig**
+(s. §1). Wind N/NW.
 
 ---
 
-### 2. Höhenwind & Drift
+### 3. Höhenwind & Drift (ICON-D2) — zentrale Gefahr
 
-**Betrachteter Fahrthöhenbereich (Rule, saisonal):** Sommer (Apr–Sep) → Boden bis
-**2000 m AGL.** Analysebereich, keine Höhenvorgabe (ADR 0001).
+**Betrachteter Fahrthöhenbereich (saisonal):** Sommer → Boden bis **2000 m AGL** (ADR 0001).
 
-**Fixed-Height-Levels (Open-Meteo MCP, ≤180 m):**
+**Fixed-Height-Levels (ICON-D2 MCP, ≤180 m):**
 
 | Höhe AGL | 06:00 | 07:00 | 08:00 |
 | --- | --- | --- | --- |
 | 10 m | 1,5 m/s N 357° | 1,3 m/s N 4° | 0,7 m/s NNE 16° |
 | ~80 m | 1,5 m/s NW 323° | 0,6 m/s SW 219° | 0,6 m/s NW 321° |
-| ~120 m | 1,5 m/s WNW 302° | 1,1 m/s SW 214° | 0,8 m/s W 277° |
 | ~180 m | 2,0 m/s W 288° | 1,5 m/s SW 228° | 1,7 m/s W 263° |
 
-**Druckflächen-Profil (Open-Meteo ICON-D2, direkt; Rule):** m AGL = Geopotential − 507 m.
+**Druckflächen-Profil (ICON-D2 direkt; m AGL = Geopotential − 507 m):**
 
 | Level | Höhe AGL | 06:00 | 07:00 | 08:00 |
 | --- | --- | --- | --- | --- |
@@ -58,129 +61,105 @@ aus **Nord** (gegen 30. Mai: NNW).
 | 800 hPa | ~1518 m | **10,9 m/s** NW 325° | **10,7 m/s** NW 328° | **9,9 m/s** NW 330° |
 | 700 hPa | ~2615 m | **16,7 m/s** N 335° | **18,4 m/s** N 336° | **18,2 m/s** N 338° |
 
-> ⚠️ **Wichtige Korrektur durch die Druckflächen:** Die Fixed-Height-Daten (≤180 m)
-> suggerieren „fast windstill" — das ist **irreführend.** Schon ab ~300 m frischt der
-> Wind stark auf: **~8 m/s (NW) bei 1000 m, ~11 m/s bei 1500 m, 16–18 m/s (60+ km/h)
-> bei 2600 m.** Der ruhige Boden liegt unter einer **kräftigen NW-Höhenströmung.**
+> ⚠️ **Zentrale Gefahr:** Die ruhige Bodenschicht (≤180 m, ~1–2 m/s) liegt unter einer
+> **kräftigen NW-Höhenströmung:** ~8 m/s bei 1000 m, ~11 m/s bei 1500 m, **16–18 m/s
+> (60+ km/h) bei 2600 m.** Jeder Steigflug in den Fahrthöhenbereich verlässt die Ruhe.
 
-**Markante Geschwindigkeitsscherung** (Rule): ~2 m/s bei 300 m → 8 m/s bei 1000 m →
-11 m/s bei 1500 m. Wer über ~500 m steigt, verlässt die ruhige Bodenschicht und gerät
-in zügigen NW-Transport. **Drift:** bodennah gering/wechselhaft, aber ab Fahrthöhe
-~1000 m klar **NW → SE (Richtung Graz)**, ~8 m/s → in 2 h ~50+ km.
-
-> **Konsequenz:** Tief (<300 m) fast stationär und ruhig — aber **jeder Steigflug in den
-> Fahrthöhenbereich bedeutet kräftigen NW-Wind und eine ausgeprägte Scherzone.** Das ist
-> die zentrale Änderung gegenüber dem ersten Eindruck.
+**Markante Geschwindigkeitsscherung:** ~2 m/s (300 m) → 8 m/s (1000 m) → 11 m/s (1500 m).
+**Drift** ab Fahrthöhe klar NW→SE (Richtung Graz), ~8 m/s → ~50+ km in 2 h.
 
 ---
 
-### 3. Luftraum / Drift-Kegel (Rule 5, ADR 0001)
+### 4. Luftraum / Drift-Kegel (Rule 5, ADR 0001)
 
-Bodennah (<300 m) Drift schwach/wechselhaft, Versatz klein. **Aber ab Fahrthöhe
-~1000 m: kräftiger NW-Strom (~8 m/s, 315°) → Drift klar nach SE, direkt Richtung
-Graz-Stadt und LOWG CTR**, in 2 h ~50+ km. Der Drift-Kegel kreuzt die CTR, sobald man
-über die Bodenschicht steigt.
+Bodennah Drift schwach/wechselhaft. **Ab Fahrthöhe ~1000 m: NW-Strom → Drift SE direkt
+Richtung Graz-Stadt und LOWG CTR.** Kegel kreuzt CTR, sobald man über die Bodenschicht steigt.
 
-> Gefahrenhinweis, **keine Freigabe.** NOTAM/AIP prüfen, ggf. Koordination LOWG. Tief
-> bleiben hält die Drift klein; jeder Steigflug führt nach SE in die CTR.
+> Gefahrenhinweis, **keine Freigabe.** NOTAM/AIP + Koordination LOWG. Tief bleiben hält
+> Drift klein; jeder Steigflug führt nach SE in die CTR.
 
 ---
 
-### 4. Turbulenz & Windscherung
+### 5. Turbulenz & Windscherung
 
-- **Richtungsscherung markant nahe Boden:** 10 m N (357°) → 80–120 m W/SW (302°→219° um
-  07:00). Dreht 80–140° auf den ersten ~100 m. Bei schwachem Wind harmlos für die
-  Struktur, aber **spürbarer Richtungswechsel direkt nach dem Abheben** — Korb kann sich
-  drehen/seitlich versetzen.
-- **Geschwindigkeitsscherung: markant** (Druckflächen): ~2 m/s bei 300 m → 8 m/s bei
-  1000 m → 11 m/s bei 1500 m. Ausgeprägte Scherzone ~500–1500 m AGL — beim Durchsteigen
-  Schaukeln/Beschleunigung erwartbar. (Die ≤180-m-Daten allein zeigten das **nicht**.)
-- **Konvektive Turbulenz:** CAPE = 0 bis 08:00 → früh keine Thermik.
-- **Mechanisch:** schwacher Wind + wahrscheinlich stabile Nachtschicht → ruhig. Terrain
-  Stiwoll (Hügel/Hänge): bei dem N-Wind lokale Hangeffekte möglich, vom 2,2-km-Gitter
-  nicht aufgelöst.
+- **Richtungsscherung nahe Boden:** 10 m N → 80–120 m W/SW (Dreher 80–140° in ersten
+  ~100 m) — spürbarer Versatz direkt nach Abheben.
+- **Geschwindigkeitsscherung markant** (Druckflächen): 2→8→11 m/s, Scherzone ~500–1500 m
+  — Schaukeln/Beschleunigung beim Durchsteigen. (≤180-m-Daten allein zeigen das NICHT.)
+- **Konvektiv:** CAPE 0 (Ensemble min=max=0) bis 08:00 → keine Thermik früh.
 
 ---
 
-### 5. Sicht, Bewölkung & Nebel (Rule 6)
+### 6. Sicht, Bewölkung & Nebel (Rule 6)
 
-- **Sicht: ~38–39 km.** Gut.
-- **Bewölkung:** 06:00 **85 % mittelhoch** (Ac/As, deutlich über Fahrthöhe), dann
-  Auflockerung 07:00 (8 %) / 08:00 (15 %). Keine tiefe Bewölkung. Freezing level ~3500 m.
-- **Nebel-Check (Rule 6):** 06:00 T 15,5 / Td 10,1 → **Spread 5,4 °C**, RH 71 %, Wind
-  1,5 m/s → **kein Strahlungsnebel.** (07:00 Spread 5,5; 08:00 6,0 — durchgehend trocken
-  genug.)
-- **Niederschlag:** 0 mm im Fenster.
+- **Sicht: ~38–39 km.** Bewölkung 06:00 **85 % mittelhoch** (über Fahrthöhe), Auflockerung
+  07/08. Freezing level ~3500 m.
+- **Nebel-Check:** ICON 06:00 T 15,5 / Td 10,1 → Spread **5,4 °C**; GeoSphere T 19,3 /
+  Td 11,1 → Spread ~8 °C. Beide klar über Nebelgrenze → **kein Strahlungsnebel.**
+- **Niederschlag im Fenster:** 0 mm (Punkt).
 
 ---
 
-### 6. Niederschlag Vortag/Nacht (24-h-Rückblick, Rule)
+### 7. Niederschlag & Böen über Fläche (Box 30×30 km, GeoSphere; Rule)
 
-24 h vor Start (30.5. 06:00 – 31.5. 06:00): **0 mm, durchgehend trocken.** Auch der
-Vortag (30.5.) blieb trocken trotz Nachmittagsbewölkung.
+5×5-Gitter, ±15 km um Stiwoll. Box-Maximum:
 
-- **Nebel-Verstärkung:** keine — trockener Boden. Nebel-Verdikt (Abschnitt 5) bleibt
-  „kein Nebel".
-- **Reststabilität:** keine nächtliche Restkonvektion.
-- **Boden & Logistik:** Felder trocken; Bergung unproblematisch.
+| Zeit | Box-Max Niederschlag | Box-Max Böe | Lage | Luv? |
+| --- | --- | --- | --- | --- |
+| 06:00 | 0,1 mm | 8,2 m/s | 13 km @ 263° | W (quer) |
+| 07:00 | 0,3 mm | 8,8 m/s | 16 km @ 335° | ⚠️ NNW luvseitig |
+| 08:00 | 0,0 mm | 8,6 m/s | 16 km @ 335° | NNW luvseitig |
 
----
+Box ruhiger als am 30. Mai (max ~8–9 m/s); Niederschlag vernachlässigbar (≤0,3 mm). Kein
+nennenswertes heranziehendes Feld.
 
-### 7. Gewitterneigung (graduiert, Rule + ADR 0002)
-
-- **Im Fenster (06–08):** CAPE = 0 → **vernachlässigbar.**
-- **Tagesverlauf:** CAPE steigt zügig **10 (09:00) → 110 (10:00) → 260 J/kg (11:00)**,
-  weather_code 1–2, **keine Donner-Codes.** Lifted Index / CIN nicht verfügbar (null).
-- **Grad: vernachlässigbar im Fenster, moderat ab spätem Vormittag.** Peak 260 J/kg
-  liegt unter der No-Go-Schwelle (~500). **Kein Gewitter-No-Go** — aber der rasche
-  CAPE-Anstieg verschärft den Land-by-Trigger (siehe unten).
+**Niederschlag Vortag/Nacht (24-h-Rückblick):** 0 mm, trocken (auch Vortag trotz
+Nachmittagsbewölkung) → keine Nebelverstärkung, keine Restinstabilität, Felder trocken.
 
 ---
 
-### 8. „Be on the ground by" — Thermik-Onset (Rule 7)
+### 8. Gewitterneigung (graduiert; Rule + ADR 0002)
 
-CAPE: **0 bis 08:00**, dann **schneller Anstieg: 10 (09:00) → 110 (10:00) → 260 J/kg
-(11:00).** Deutlich rascher und höher als am 30. Mai. Böen tagsüber bis **>60 km/h**
-(Nachmittag, außerhalb Fenster). **Thermik-Onset ~09:00, dann zügig.**
-
-> **Landung bis spätestens ~08:30**, abgeleitet aus Thermik-Onset (CAPE springt ab
-> 09:00). Nicht verlängern — der Tag wird konvektiv aktiv.
+- **Im Fenster:** CAPE 0 (Ensemble min=max=0) → **vernachlässigbar.**
+- **Tagesverlauf:** CAPE 10 (09:00) → 110 (10:00) → **260 J/kg (11:00)**, keine
+  Donner-Codes. LI/CIN nicht verfügbar.
+- **Grad: vernachlässigbar im Fenster, moderat ab spätem Vormittag. Peak 260 < No-Go-
+  Schwelle 500 → kein Gewitter-No-Go**, aber rascher CAPE-Anstieg verschärft Land-by.
 
 ---
 
-### 9. Gesamtbewertung
+### 9. „Be on the ground by" — Thermik-Onset (Rule 7)
+
+CAPE 0 bis 08:00, dann Sprung ab 09:00 (260 J/kg um 11:00). **Thermik-Onset ~09:00, zügig.**
+→ **Landung spätestens ~08:30.**
+
+---
+
+### 10. Gesamtbewertung
 
 | Kriterium | Bewertung |
 | --- | --- |
-| Bodenwind Mittel | ✅ ideal (≤1,5 m/s) |
-| **Bodenböen** | ⚠️ **Flag durchgehend ab 06:00; Böe 3,7 m/s nahe No-Go** |
-| Sicht | ✅ ~38 km |
-| Bewölkung | ⚠️ 06:00 85 % mittelhoch (über Fahrthöhe), löst auf |
-| Nebel | ✅ keiner (Spread 5,4 °C) |
-| Niederschlag Vortag/Nacht | ✅ 0 mm, trocken |
-| Gewitterneigung | ⚠️ moderat ab spätem Vormittag (kein No-Go); verschärft Land-by |
-| Konvektion früh | ✅ CAPE 0 bis 08:00 |
-| Bodennahe Richtungsscherung | ⚠️ 80–140° Dreher in ersten ~100 m |
-| Höhenwind (Druckflächen) | ⛔ **kräftig: ~8 m/s 1000 m, ~11 m/s 1500 m, 18 m/s 2600 m** |
-| Geschwindigkeitsscherung 500–1500 m | ⚠️ **markant** (2→11 m/s) |
-| Drift ab Fahrthöhe | ⚠️ NW→SE Richtung Graz/LOWG, ~50+ km in 2 h |
-| Datenbasis | ⚠️ nur Modell, am Laufrand — frisch nachprüfen |
+| Konfidenz | ⚠️ mittel (Böen-Streuung Ensemble 1,6–5,4; Modelle uneinig) |
+| Bodenwind Mittel | ✅ ideal (≤1,1 m/s, GeoSphere) |
+| Bodenböen | ⚠️ Flag; 4,0 m/s an No-Go, Ensemble bis 5,4 |
+| Böenfeld Fläche | ✅ moderat (~8–9 m/s, kein heranziehendes Feld) |
+| Sicht / Bewölkung | ✅ ~38 km; 06:00 85 % mittelhoch, löst auf |
+| Nebel | ✅ keiner |
+| Niederschlag Fenster + Vortag | ✅ ~0 mm |
+| Gewitterneigung | ⚠️ moderat ab spätem Vormittag (kein No-Go) |
+| Höhenwind (Druckflächen) | ⛔ **8 m/s 1000 m, 11 m/s 1500 m, 18 m/s 2600 m** |
+| Geschwindigkeitsscherung 500–1500 m | ⚠️ markant |
+| Drift / Luftraum | ⚠️ ab Fahrthöhe NW→SE in LOWG CTR |
 
-### Fazit: **FAHRBAR — mit Auflagen**
+### Fazit: **FAHRBAR — mit Auflagen** (Konfidenz mittel)
 
-Ruhig **nur am Boden** (<300 m). Korrektur durch die Druckflächen: darüber liegt eine
-**kräftige NW-Höhenströmung mit markanter Scherzone** — entgegen dem ersten Eindruck aus
-den ≤180-m-Daten. Damit ähnelt der 31. Mai dem 30. Mai (starker NW-Wind aloft), ist aber
-am Boden böiger und konvektiv aktiver. Auflagen:
+Ruhig **nur am Boden.** Darüber kräftige NW-Höhenströmung + markante Scherzone — Boden
+täuscht. Auflagen:
 
-1. **Höhenwind/Scherung beachten** — über ~500 m frischt es rasch auf (8 m/s bei 1000 m,
-   11 m/s bei 1500 m). Steigflug = zügiger NW-Transport + Schaukeln in der Scherzone;
-   Fahrhöhe bewusst wählen.
-2. **Drift in die LOWG CTR** — ab Fahrthöhe NW→SE Richtung Graz/Flughafen. NOTAM/AIP +
-   Koordination klären; tief bleiben hält Drift klein.
-3. **Böen am Start beobachten** — 3,7-m/s-Böen schon um 06:00. Bei Böen Richtung 4 m/s
-   Start verschieben/abbrechen.
-4. **Früh landen (~08:30)** — CAPE springt ab 09:00 (260 J/kg um 11:00).
+1. **Höhenwind/Scherung** — über ~500 m rasch auffrischend (8 m/s 1000 m, 11 m/s 1500 m);
+   Steigflug = zügiger NW-Transport + Schaukeln; Fahrhöhe bewusst wählen.
+2. **Drift in LOWG CTR** ab Fahrthöhe — NOTAM/AIP + Koordination; tief bleiben.
+3. **Bodenböen konfidenz-bedingt vorsichtig** — GeoSphere 4,0 m/s, Ensemble bis 5,4;
+   bei Böen Richtung 4 m/s verschieben/abbrechen. Frischen Lauf prüfen.
+4. **Früh landen (~08:30)** — Thermik-Onset, CAPE springt ab 09:00.
 5. **Richtungsscherung nahe Boden** — Dreher N→W/SW in ersten 100 m; sanft steigen.
-6. **Daten frisch prüfen** — keine Messung, Lauf endet ~09:00; vor Rig-up neuen Lauf +
-   lokale Beobachtung.

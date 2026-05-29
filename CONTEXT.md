@@ -108,6 +108,26 @@ it stopped — rain ending near dawn is the worst case. The section covers all t
 
 Not a standalone go/no-go, but a modifier to the fog verdict and a logistics flag.
 
+### Precip & gusts are observed over an area, not just the launch point
+
+ICON-D2 forecasts precipitation and gusts for the whole region, and a clean point
+forecast at the launch site can sit next to a shower or gust field that drifts onto the
+flight. So observe both over a **box centred on the launch site**:
+
+- **Sommer (Apr–Sep): 30×30 km.**
+- **Winter (Okt–Mär): 100×100 km.**
+
+Sample the box on a **coarse grid sized to the box** (summer ~5×5 ≈ 7 km spacing;
+winter ~5×5 ≈ 25 km spacing) — convective cells and gust fields at these scales exceed
+the spacing, so nothing large slips between samples. For precip and gusts report: the
+**box maximum**, **where** it is (bearing + distance from launch), and whether it is
+**upwind** (drifting toward the flight). The box maximum governs the flag — a clean
+launch-point value alone no longer justifies "trocken/ruhig".
+
+Judge "upwind" from **both** surface (10 m) and flight-level wind (surface vs. aloft can
+differ sharply — see 31 May); for convective cells use a **mid-level steering wind
+(~700 hPa)**, which governs cell movement. Note which layer applies.
+
 ### "Be on the ground by" = thermal onset
 
 The recommended land-by time is governed by the **start of thermal activity**, not a
@@ -155,6 +175,58 @@ Rules:
   AGL — meaningless).
 - Label every pressure level with BOTH hPa and computed **m AGL** = geopotential height
   − site elevation MSL, so it lines up with the fixed-height column.
+
+### Forecast confidence: ICON ensemble + cross-model agreement
+
+Every briefing carries an explicit confidence/uncertainty statement, derived from
+**two independent signals** — not presented as if one deterministic run were ground
+truth:
+
+1. **ICON-D2 ensemble spread** — pull `icon_d2_eps` (Open-Meteo ensemble endpoint) and
+   report the member spread (min–max / mean) for the decision-driving fields: 10 m wind
+   & gusts, CAPE, precipitation. This measures the *magnitude* of uncertainty.
+2. **Cross-model agreement** — does the surface spine (GeoSphere AROME-Austria) and,
+   where in range, AROME agree with ICON-D2 on the key fields? Divergence between two
+   independent high-res models is itself a confidence-lowering flag.
+
+Translate to a verdict:
+
+- **hoch** — ensemble tightly clustered AND models agree.
+- **mittel** — moderate spread or one field where models diverge; name it.
+- **niedrig** — wide ensemble spread OR models clearly disagree → verdict is
+  conditional, advise re-checking a fresh run.
+
+Lead time and radiosonde corroboration (existing rule) feed the same statement.
+
+### AROME is primary where it covers the site
+
+Météo-France AROME (1.3 km, `meteofrance_arome_france_hd`) resolves Alpine terrain
+better than ICON-D2 (2.2 km). **Where AROME covers the launch site, it is the primary
+model**; ICON-D2 fills everything outside AROME's domain. The model spine is therefore
+location-dependent.
+
+Always **range-check first**: AROME's domain is France + immediate borders (W Germany,
+N Italy, NE Spain, far-W Austria). It does NOT cover Stiwoll / eastern Austria — there
+the API returns null values or "No data available", and the briefing falls back to
+ICON-D2 as primary. State which model is primary in the briefing.
+
+ICON-D2 remains the canonical fallback and still feeds the ensemble-confidence rule
+(`icon_d2_eps`); AROME has no ensemble exposed here.
+
+### GeoSphere Austria is primary for surface fields (two-spine split)
+
+For Austrian sites the briefing uses a **two-spine model split**:
+
+- **Surface fields → GeoSphere AROME-Austria** (`geosphere_arome_austria` via Open-Meteo,
+  2.5 km, 60 h, covers all of Austria incl. Stiwoll): ground **wind, temperature,
+  precipitation, gusts**. This is the Alpine high-res model and is primary where terrain
+  matters most — the surface.
+- **Aloft → ICON-D2**: upper-air/pressure-level winds, drift, CAPE, freezing level.
+
+The split **propagates to every surface-field consumer**: the area-box precip/gust scan
+and the 24 h prior-precip look-back also use GeoSphere where it covers. Outside
+GeoSphere's domain, ICON-D2 is the surface fallback. State the surface spine in the
+briefing.
 
 ### Units
 
